@@ -1,0 +1,3563 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: BatePe
+  m_Compressed: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves:
+  - m_Path: CAT01
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: edf7cfbfedf7cfbf
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: toonix
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf7df7ffbf7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS
+    m_Times:
+      m_NumItems: 4
+      m_Data: 0085a325
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 4
+      m_Data: fdf78fbf9e77a1c1c6d720c1fdf78fbf
+    m_Slopes:
+      m_NumItems: 16
+      m_Range: 0.10304816
+      m_Start: -0.05152408
+      m_Data: 5dd885dff77d3fd007611776
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf7df79fbf7df79
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06
+    m_Times:
+      m_NumItems: 3
+      m_Data: 00a6a7
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 3
+      m_Data: fbf71f8243881f82fbf71f82
+    m_Slopes:
+      m_NumItems: 12
+      m_Range: 0.028399322
+      m_Start: -0.026598563
+      m_Data: beadef67aeeff70fec
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07
+    m_Times:
+      m_NumItems: 3
+      m_Data: 00a6a7
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 3
+      m_Data: 03f81f7f53681f7f03f81f7f
+    m_Slopes:
+      m_NumItems: 12
+      m_Range: 0.034236632
+      m_Start: -0.032038633
+      m_Data: beadeb65aeeff70fe8
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf75f84fbf75f84
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09
+    m_Times:
+      m_NumItems: 5
+      m_Data: 0034869003
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 5
+      m_Data: 3b6833813b3833813b4834813b6833813b683381
+    m_Slopes:
+      m_NumItems: 20
+      m_Range: 0.26092213
+      m_Start: -0.111989304
+      m_Data: dba575dacf019ab761dba5799ba66d
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10
+    m_Times:
+      m_NumItems: 7
+      m_Data: 001014a74d2114
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: 2b78727a1b986e790bf8ab791b482b7a1ba8eb792bd8307a2b78727a
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.5931125
+      m_Start: -1.0498898
+      m_Data: 2999ae2580fe6a9b9a299aa6699d8eaaae76a99aa2
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: dbf7df7fdbf7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12
+    m_Times:
+      m_NumItems: 7
+      m_Data: 002128a72b1b17
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: db57a57fd3b72a7fdbb7ee7edbc7ef7edba7ee7ed3b7287fdb57a57f
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.4376229
+      m_Start: -0.7377287
+      m_Data: 5ff87ddfef511ff879dff77d9ef2ad1f00a25ff77d
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: f3f7df7ff3f7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13/CAT14
+    m_Times:
+      m_NumItems: 7
+      m_Data: 002428a72b220d
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: 9c88a2d7944966d40c2ae8d10c2ae8d1d43967d3c43823d79c88a2d7
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 0.7532597
+      m_Start: -0.32493317
+      m_Data: 5bd769e5df47dbb66ddbb66d11008c5840785b966d
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15
+    m_Times:
+      m_NumItems: 5
+      m_Data: 0034769c07
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 5
+      m_Data: bb770c81bba70c81bb27cd80bb870c81bb770c81
+    m_Slopes:
+      m_NumItems: 20
+      m_Range: 0.16791439
+      m_Start: -0.14281908
+      m_Data: f55ee3367033f55ff3756aaff55ccf
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16
+    m_Times:
+      m_NumItems: 7
+      m_Data: 001014a750280a
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: c3674d7bd347d17adbf7d37ad387127bd3a7117bc3b74d7bc3674d7b
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.273793
+      m_Start: -0.24404314
+      m_Data: 0cb43ccebf988bc1248bb22c0bb014cbc014cbb22c
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: 1bf8df7f1bf8df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18
+    m_Times:
+      m_NumItems: 7
+      m_Data: 002125a32f1e17
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: 1b989a7f1b58d47e1328107f13f8107f1308127f1bb8577f1b989a7f
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.4341108
+      m_Start: -0.7993542
+      m_Data: 222886211056a2288ae2288a622caae22faae2288a
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: 1bf8df7f1bf8df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19/CAT20
+    m_Times:
+      m_NumItems: 6
+      m_Data: 002b46a33207
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 6
+      m_Data: 609762d888a6e5d5685626d5a84665d658a722d8609762d8
+    m_Slopes:
+      m_NumItems: 24
+      m_Range: 0.46935374
+      m_Start: -0.24129632
+      m_Data: 5f177e17f05f20f881632b89606a8560e881
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT21
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf7df7ffbf7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf7df7ffbf7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL
+    m_Times:
+      m_NumItems: 4
+      m_Data: 0082a625
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 4
+      m_Data: fbf7df7ffb37e17ffbd7e07ffbf7df7f
+    m_Slopes:
+      m_NumItems: 16
+      m_Range: 0.25465438
+      m_Start: -0.22422558
+      m_Data: 3770dff77fdfb777e3b77ddf
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_4
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fb67f37ffb67f37f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_3
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fb77cc7ffb77cc7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_1
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fdef9fcdfdef9fcd
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_2
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: f9ef9fcdf9ef9fcd
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT28
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: 49efdfd949efdfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT29
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: adf0dfd9adf0dfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT30
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: 49efdfd949efdfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT06/CAT31
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: adf0dfd9adf0dfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT32
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: 49efdfd949efdfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT05/CAT33
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: adf0dfd9adf0dfd9
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT34
+    m_Times:
+      m_NumItems: 6
+      m_Data: 00971c2f1b00
+      m_BitSize: 7
+    m_Values:
+      m_NumItems: 6
+      m_Data: fdef9fd5a56e22d575aee2d4858e22d5fdef9fd5fdef9fd5
+    m_Slopes:
+      m_NumItems: 24
+      m_Range: 0.3156365
+      m_Start: -0.16574353
+      m_Data: 5e288600f973611886b8a790e9777d62e885
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT34/CAT35
+    m_Times:
+      m_NumItems: 7
+      m_Data: 002e548f320703
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: 13a80b7e93b74b718be7cb6e8be7cb6e13a88b7c13a8cb7d13a80b7e
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.7917756
+      m_Start: -0.982161
+      m_Data: a1188a9ae8856118866248866298866248867e0db4
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT34/CAT35/CAT36
+    m_Times:
+      m_NumItems: 8
+      m_Data: 002410a83c141e03
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 8
+      m_Data: 03789e8c03d85e8903f8df7f03f8df7f03f8df7f03985e8b0378de8c03789e8c
+    m_Slopes:
+      m_NumItems: 32
+      m_Range: 3.6780488
+      m_Start: -1.1814163
+      m_Data: 144551d4b55014455114455114455194744914255114f02b
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37
+    m_Times:
+      m_NumItems: 7
+      m_Data: 00282ea72b2203
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 7
+      m_Data: f62fbfd1f6afbcd913789d2913789d29de6fbdd7f62f3fd2f62fbfd1
+    m_Slopes:
+      m_NumItems: 28
+      m_Range: 1.354976
+      m_Start: -0.9901677
+      m_Data: 6debbab4d8f7aeebbaaeebbaab3d8eaedbb6d99f00
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37/CAT38
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: faefc07efaefc07e
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT39
+    m_Times:
+      m_NumItems: 6
+      m_Data: 002b46a02b11
+      m_BitSize: 8
+    m_Values:
+      m_NumItems: 6
+      m_Data: f9ef9fd549eedcd4e92d5cd4f12d5cd4a14f9fd5f9ef9fd5
+    m_Slopes:
+      m_NumItems: 24
+      m_Range: 0.48427784
+      m_Start: -0.2559251
+      m_Data: 1ee88100377020088268788a7ec887222882
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT39/CAT40
+    m_Times:
+      m_NumItems: 27
+      m_Data: 00891951542011741c50741851641c91321c143500
+      m_BitSize: 6
+    m_Values:
+      m_NumItems: 27
+      m_Data: 5ba8b476cb3734826317b3850b37327e3bb66f6b0b37327e6317b3850b37327e3bb66f6b0b37327e6317b3850b37327e3bb66f6b0b37327e6317b3850b37327e3bb66f6b0b37327e6317b3850b37327e3bb66f6b7bd6b06fb3a631734347737bab47f47353a834765ba8b476
+    m_Slopes:
+      m_NumItems: 108
+      m_Range: 3.366274
+      m_Start: -1.6831474
+      m_Data: dff77d1b8782dff77d480490dff77d36eb63dff77d480490dff77d36eb63dff77d480490dff77d36eb63dff77d480490dff77d36fb63dff77d480490dfd77debba6ef67b6ba2a86dab2872e4277e8eb680
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT39/CAT40/CAT41
+    m_Times:
+      m_NumItems: 49
+      m_Data: c02b3a8652e70c518652c790318852e60c328652e78c418652670cd2d45103
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 49
+      m_Data: 0be8a08d0b9860890bf8df7f0bf8df7f0bf8df7f0b2821920b8863b50bd863ba0bf862ad0b2821920bf8df7f0bf8df7f0bf8df7f0b2821920b8863b50bd863ba0bf862ad0b2821920bf8df7f0bf8df7f0bf8df7f0b2821920b8863b50bd863ba0bf862ad0b2821920bf8df7f0bf8df7f0bf8df7f0b2821920b8863b50bd863ba0bf862ad0b2821920bf8df7f0bf8df7f0bf8df7f0b2821920b8863b50bd823ba0bf8a2ac0b0822a00b8820880bf8df7f0bf8df7f0bf8df7f0bd8608d0be8208e0be8a08d
+    m_Slopes:
+      m_NumItems: 196
+      m_Range: 8.269106
+      m_Start: -4.251811
+      m_Data: 200882e0b78120088220088220f97e20ea6fe0c86aa0a78de0f69ce0059020078520088220f97e20fa6fe0c86aa0a78de0f69ce0059020078520088220f97e20ea6fe0c86aa0a78de0f69ce0059020078520088220f97e20ea6fe0c86aa0a78de0f69ce0059020078520088220f97e20ea6fe0c86aa0a78de0d69ca0059ce02590a07781200882605882a0987ee0e781604973
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42
+    m_Times:
+      m_NumItems: 33
+      m_Data: c07bd51a51a339a3486b470dd78e1acd8d71a25203
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 33
+      m_Data: ceae3cd1468ebcd6abf69e2baecdbdd1e62dbec7aecdbdd186cd3dd7abf65e2b86cd3dd7de0d3ec8c6ed3dcd86cd3dd7abf65e2b86cd3dd7de0d3ec8c6ed3dcd86cd3dd7abf65e2b86cd3dd7de0d3ec8c6ed3dcd86cd3dd7abf65e2b86cd3dd7de0d3ec8d6adbdcfc68dbdd5cbc69e2cdbc61e341b975e30a6ae3cd7ceaebcd1ceae3cd1
+    m_Slopes:
+      m_NumItems: 132
+      m_Range: 3.1925583
+      m_Start: -1.4203488
+      m_Data: dbc67157378e1bb76d1f77141cc771d7f6ca1687dfdeb634e106001d7755d986b61687dfdeb634e106001d7755d986b61687dfdeb634e106001d7755d986b61687dfdeb634e106001d77559af6ced7e6ff19e7efdf468adff6489f86201c97655fb618
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42/CAT43
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: faefbe7efaefbe7e
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CAT02
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fdf78fbffdf78fbf
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: CAT03
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fdf78fbffdf78fbf
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: buraco
+    m_Times:
+      m_NumItems: 101
+      m_Data: d8b871e3c68d22376edcb871eac68d1b376edcb871e3c66d1c374eddb871e3c68d1b376edc38
+      m_BitSize: 3
+    m_Values:
+      m_NumItems: 101
+      m_Data: 9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7ff96ff67f9feddf7f
+    m_Slopes:
+      m_NumItems: 404
+      m_Range: 0.0016593933
+      m_Start: -0.00060749054
+      m_Data: 80ebba97205cd7755dc0ffbb80ebba97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755dc0ffbb80ebba97205cd7755d40dfbb80ebba97205cd7755d40dfbb80ebba97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755dc0ffbb80ebba97205cd7755dc0ffbb80ebba97205cd7755d40dfbb80ebba97205cd7755d40dfbb80ebba97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000eef300d7755dc0ffbb80ebba97205cd7755dc0ffbb80ebba97205cd7755d40dfbb80ebba97205cd7755d40dfbb80ebba97205c2e0000eef300d7755d97205c2e0000eef300d7755d97205c2e0000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: mesh_nuvem
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fbf7df7ffbf7df7f
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: sombra
+    m_Times:
+      m_NumItems: 2
+      m_Data: 009a02
+      m_BitSize: 9
+    m_Values:
+      m_NumItems: 2
+      m_Data: fcf75fdafcf75fda
+    m_Slopes:
+      m_NumItems: 8
+      m_Range: 0
+      m_Start: 0
+      m_Data: 000000000000
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT01
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: toonix
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1.2050804E-13, y: 0.8172467, z: -0.099868685}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.2050804E-13, y: 0.8172467, z: -0.099868685}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.42037085, y: 1.9073486E-08, z: -4.6566128E-12}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.42037085, y: 1.9073486E-08, z: -4.6566128E-12}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.41528526, y: 0, z: 1.8626451E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.41528526, y: 0, z: 1.8626451E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.41486326, y: -9.536743E-09, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.41486326, y: -9.536743E-09, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: -5.9604643E-10, z: 0.116128124}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: -5.9604643E-10, z: 0.116128124}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -1.3202978, y: 1.4305114E-08, z: 1.5258789E-07}
+        inSlope: {x: -1.1419612E-14, y: -2.1457521E-07, z: -4.577609E-06}
+        outSlope: {x: -2.3542492E-05, y: -2.1464803E-07, z: -4.5791467E-06}
+        tangentMode: 0
+      - time: 0.5333328
+        value: {x: -1.3202978, y: -9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: -1.1419612E-14, y: -2.4966315E-11, z: -2.2911386E-06}
+        outSlope: {x: 1.1770572E-05, y: -2.152296E-11, z: -2.2894933E-06}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -1.3202977, y: -1.4305114E-08, z: -1.5258789E-07}
+        inSlope: {x: -1.1771246E-05, y: -1.7884845E-07, z: -1.3043749E-09}
+        outSlope: {x: -2.6644235E-14, y: -1.7873579E-07, z: -8.8774654E-10}
+        tangentMode: 0
+      - time: 1.666666
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.1419612E-14, y: 4.2926507E-07, z: -0}
+        outSlope: {x: -2.6644235E-14, y: 4.2903756E-07, z: 6.779024E-11}
+        tangentMode: 0
+      - time: 2.5333328
+        value: {x: -1.3202978, y: -9.536743E-09, z: 1.5258789E-07}
+        inSlope: {x: -1.1419612E-14, y: -7.1656444E-08, z: 2.289935E-06}
+        outSlope: {x: -2.6644235E-14, y: -7.1596176E-08, z: 2.2886836E-06}
+        tangentMode: 0
+      - time: 2.7333336
+        value: {x: -1.320298, y: 4.7683715E-09, z: 0}
+        inSlope: {x: 1.1771246E-05, y: 1.4303163E-07, z: 6.866892E-06}
+        outSlope: {x: -1.1771246E-05, y: 1.4315044E-07, z: 6.8684935E-06}
+        tangentMode: 0
+      - time: 2.7666664
+        value: {x: -1.3202978, y: 1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -1.1771246E-05, y: -1.4296421E-07, z: 1.7441354E-09}
+        outSlope: {x: 2.3542492E-05, y: -1.431408E-07, z: -1.1706838E-09}
+        tangentMode: 0
+      - time: 2.9333324
+        value: {x: -1.320298, y: 0, z: 0}
+        inSlope: {x: 1.1771246E-05, y: 2.145787E-07, z: -2.1382872E-10}
+        outSlope: {x: -1.1770572E-05, y: 2.1446549E-07, z: -1.2020579E-10}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -1.3202978, y: 1.4305114E-08, z: 1.5258789E-07}
+        inSlope: {x: -1.4604226E-05, y: 1.4294274E-07, z: -8.4997487E-10}
+        outSlope: {x: 1.1771246E-05, y: 1.4297844E-07, z: -1.3086919E-09}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: 9.536889E-06, y: 2.8610037E-07, z: -2.288803E-06}
+        outSlope: {x: 1.8528805E-06, y: 2.8619843E-07, z: -2.2895874E-06}
+        tangentMode: 0
+      - time: 0.1333332
+        value: {x: -0.37227416, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 2.8621363E-07, z: 1.6683832E-09}
+        outSlope: {x: -4.44096E-15, y: 2.8609898E-07, z: -1.3552522E-09}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: 5.885286E-06, y: 2.8597887E-07, z: -0}
+        outSlope: {x: -5.885623E-06, y: 2.8610995E-07, z: -0}
+        tangentMode: 0
+      - time: 0.5333328
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -0, z: -4.5777288E-06}
+        outSlope: {x: -4.4407058E-15, y: -0, z: -4.575903E-06}
+        tangentMode: 0
+      - time: 0.56666756
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.9031596E-15, y: -0, z: 2.014037E-09}
+        outSlope: {x: 5.885623E-06, y: -0, z: 3.0357576E-09}
+        tangentMode: 0
+      - time: 0.6333332
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 9.536889E-06, y: -0, z: -4.579415E-06}
+        outSlope: {x: 1.8528805E-06, y: -0, z: -4.577585E-06}
+        tangentMode: 0
+      - time: 0.66666603
+        value: {x: -0.37227407, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 1.8528805E-06, y: -0, z: 4.578079E-06}
+        outSlope: {x: 3.6510564E-06, y: -0, z: 4.5756638E-06}
+        tangentMode: 0
+      - time: 0.7333336
+        value: {x: -0.3722743, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.324265E-05, y: -0, z: -4.5786924E-06}
+        outSlope: {x: -3.59677E-06, y: -0, z: -4.5778356E-06}
+        tangentMode: 0
+      - time: 0.7666664
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 7.302531E-06, y: -0, z: 4.577823E-06}
+        outSlope: {x: -5.885623E-06, y: -0, z: 4.5787374E-06}
+        tangentMode: 0
+      - time: 1.0333328
+        value: {x: -0.37227407, y: -1.9073486E-08, z: 0}
+        inSlope: {x: 9.591384E-06, y: -1.1688972E-10, z: 4.5777288E-06}
+        outSlope: {x: -5.9397785E-06, y: -9.640118E-11, z: 4.575903E-06}
+        tangentMode: 0
+      - time: 1.0666676
+        value: {x: -0.37227425, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.1389118E-05, y: 2.8594903E-07, z: -2.014037E-09}
+        outSlope: {x: 5.885623E-06, y: 2.8611382E-07, z: -2.6087499E-09}
+        tangentMode: 0
+      - time: 1.2666664
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: 9.536889E-06, y: -1.0347791E-11, z: -0}
+        outSlope: {x: 1.8528805E-06, y: -0, z: -0}
+        tangentMode: 0
+      - time: 1.6333332
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -5.724344E-07, z: -4.5776364E-06}
+        outSlope: {x: -1.798385E-06, y: -5.721969E-07, z: -4.578936E-06}
+        tangentMode: 0
+      - time: 1.666666
+        value: {x: -0.37227407, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 3.6512654E-06, y: 4.0352544E-11, z: -2.2956193E-09}
+        outSlope: {x: -5.885286E-06, y: -0, z: -1.6999497E-09}
+        tangentMode: 0
+      - time: 1.7999992
+        value: {x: -0.37227407, y: 1.9073486E-08, z: 0}
+        inSlope: {x: -3.8065373E-15, y: 5.725538E-07, z: -0}
+        outSlope: {x: 1.7982821E-06, y: 5.721952E-07, z: 1.8799604E-10}
+        tangentMode: 0
+      - time: 1.8666668
+        value: {x: -0.37227425, y: 3.8146972E-08, z: 3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: 8.498749E-11, z: 1.3542778E-09}
+        outSlope: {x: 1.8528805E-06, y: -9.685211E-11, z: -1.6683832E-09}
+        tangentMode: 0
+      - time: 1.9333324
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: 5.885623E-06, y: -5.7236394E-07, z: 4.5782485E-06}
+        outSlope: {x: -5.885286E-06, y: -5.720238E-07, z: 4.575182E-06}
+        tangentMode: 0
+      - time: 1.9666672
+        value: {x: -0.37227407, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: 2.861864E-07, z: -1.5433933E-09}
+        outSlope: {x: -4.0872383E-06, y: 2.8640915E-07, z: -2.1380793E-09}
+        tangentMode: 0
+      - time: 2.1000004
+        value: {x: -0.37227407, y: -3.8146972E-08, z: 0}
+        inSlope: {x: -3.8065373E-15, y: -1.2367897E-10, z: -0}
+        outSlope: {x: -8.88192E-15, y: 2.6112032E-10, z: 2.1798323E-10}
+        tangentMode: 0
+      - time: 2.166666
+        value: {x: -0.37227407, y: -1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: -3.8065373E-15, y: -1.8404189E-10, z: -2.2956193E-09}
+        outSlope: {x: -8.8814115E-15, y: -1.0624686E-10, z: -1.6999497E-09}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.37227416, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.8528805E-06, y: -2.861042E-07, z: 1.8249485E-09}
+        outSlope: {x: -5.885623E-06, y: -2.8616577E-07, z: -1.1532375E-09}
+        tangentMode: 0
+      - time: 2.2999992
+        value: {x: -0.37227407, y: -1.9073486E-08, z: 0}
+        inSlope: {x: -5.885623E-06, y: 2.8595863E-07, z: -2.8286822E-09}
+        outSlope: {x: 5.885286E-06, y: 2.858596E-07, z: -2.0437307E-09}
+        tangentMode: 0
+      - time: 2.333334
+        value: {x: -0.37227416, y: 1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: 5.885286E-06, y: 5.719664E-07, z: -1.8332565E-09}
+        outSlope: {x: -1.1389769E-05, y: 5.7224037E-07, z: -2.2956193E-09}
+        tangentMode: 0
+      - time: 2.5333328
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: -1.1389769E-05, y: 1.6900112E-11, z: -0}
+        outSlope: {x: -4.4407058E-15, y: -0, z: -0}
+        tangentMode: 0
+      - time: 3.1000004
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: 5.885623E-06, y: 2.8615338E-07, z: -0}
+        outSlope: {x: -4.44096E-15, y: 2.8610611E-07, z: 2.1798323E-10}
+        tangentMode: 0
+      - time: 3.166666
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: -0, z: -2.2911736E-06}
+        outSlope: {x: 3.6510564E-06, y: -0, z: -2.2895342E-06}
+        tangentMode: 0
+      - time: 3.2333336
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: -5.449545E-08, y: -0, z: 2.2893907E-06}
+        outSlope: {x: 1.3678622E-05, y: 1.0365556E-11, z: 2.2888337E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: -5.9397785E-06, y: 2.8597887E-07, z: -0}
+        outSlope: {x: 5.9401186E-06, y: 2.8608977E-07, z: -3.2282035E-10}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -3.8065373E-15, y: -1.4305019E-07, z: -0}
+        outSlope: {x: 5.885623E-06, y: -1.430974E-07, z: -0}
+        tangentMode: 0
+      - time: 0.2666664
+        value: {x: -0.372274, y: 0, z: 0}
+        inSlope: {x: 9.591384E-06, y: 1.4305728E-07, z: -4.5776674E-06}
+        outSlope: {x: -5.9401186E-06, y: 1.4308422E-07, z: -4.578695E-06}
+        tangentMode: 0
+      - time: 0.29999924
+        value: {x: -0.37227416, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.1389769E-05, y: 7.663077E-11, z: -2.4521847E-09}
+        outSlope: {x: 4.087004E-06, y: 5.804627E-11, z: -2.0447053E-09}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: 9.536343E-06, y: -1.4298944E-07, z: -1.8355303E-09}
+        outSlope: {x: 1.1389769E-05, y: -1.4307516E-07, z: -2.6173839E-09}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.372274, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.9401186E-06, y: 2.860987E-07, z: -1.3596634E-09}
+        outSlope: {x: -5.9401186E-06, y: 2.8621707E-07, z: 1.7775501E-09}
+        tangentMode: 0
+      - time: 0.43333244
+        value: {x: -0.37227425, y: -9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: -4.2944203E-07, z: -4.5808606E-06}
+        outSlope: {x: -4.4407058E-15, y: -4.291272E-07, z: -4.577191E-06}
+        tangentMode: 0
+      - time: 0.46666718
+        value: {x: -0.37227425, y: -9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.9031596E-15, y: 1.430398E-07, z: 4.5774505E-06}
+        outSlope: {x: -4.44096E-15, y: 1.431208E-07, z: 4.5798656E-06}
+        tangentMode: 0
+      - time: 0.56666756
+        value: {x: -0.37227407, y: -9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: 6.2938654E-11, z: 2.014037E-09}
+        outSlope: {x: -1.8528805E-06, y: 8.1523434E-11, z: 2.1827167E-09}
+        tangentMode: 0
+      - time: 0.6333332
+        value: {x: -0.372274, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 5.504146E-06, y: -3.5523112E-12, z: 1.5532069E-09}
+        outSlope: {x: 3.6512654E-06, y: -5.345392E-13, z: -1.3552522E-09}
+        tangentMode: 0
+      - time: 0.70000076
+        value: {x: -0.37227425, y: 1.9073486E-08, z: 0}
+        inSlope: {x: -3.7055488E-06, y: 1.429298E-07, z: 4.57728E-06}
+        outSlope: {x: 3.705761E-06, y: 1.4300285E-07, z: 4.5806187E-06}
+        tangentMode: 0
+      - time: 0.7333336
+        value: {x: -0.37227392, y: 9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: 3.705761E-06, y: -4.2917938E-07, z: 1.1977124E-09}
+        outSlope: {x: -5.994614E-06, y: -4.2928582E-07, z: -1.6578003E-09}
+        tangentMode: 0
+      - time: 0.79999924
+        value: {x: -0.3722744, y: 1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: 1.798385E-06, y: 1.433094E-07, z: -2.0800721E-09}
+        outSlope: {x: 3.7055488E-06, y: 1.4316187E-07, z: -1.6692816E-09}
+        tangentMode: 0
+      - time: 0.8666668
+        value: {x: -0.3722743, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: 5.345392E-13, z: 1.3453191E-09}
+        outSlope: {x: 1.3678622E-05, y: -0, z: -1.6683832E-09}
+        tangentMode: 0
+      - time: 1.0666676
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: 9.536343E-06, y: -4.290718E-07, z: -0}
+        outSlope: {x: 1.1389769E-05, y: -4.2936074E-07, z: -0}
+        tangentMode: 0
+      - time: 1.1333332
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -1.1389769E-05, y: -1.4294004E-07, z: 4.5776364E-06}
+        outSlope: {x: -1.8528805E-06, y: -1.431775E-07, z: 4.5789448E-06}
+        tangentMode: 0
+      - time: 1.166666
+        value: {x: -0.37227425, y: -2.8610229E-08, z: 3.0517577E-07}
+        inSlope: {x: -1.8528805E-06, y: 4.2892978E-07, z: -4.5754614E-06}
+        outSlope: {x: 4.087004E-06, y: 4.2881302E-07, z: -4.5739644E-06}
+        tangentMode: 0
+      - time: 1.2000008
+        value: {x: -0.37227425, y: 2.8610229E-08, z: -3.0517577E-07}
+        inSlope: {x: 9.536343E-06, y: 5.7181757E-07, z: -4.573567E-06}
+        outSlope: {x: 1.8528805E-06, y: 5.7210565E-07, z: -4.575339E-06}
+        tangentMode: 0
+      - time: 1.2333336
+        value: {x: -0.37227407, y: 9.536743E-09, z: 0}
+        inSlope: {x: 1.8528805E-06, y: -7.1530786E-07, z: 4.57865E-06}
+        outSlope: {x: -4.359728E-07, y: -7.154366E-07, z: 4.5776674E-06}
+        tangentMode: 0
+      - time: 1.666666
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -3.8065373E-15, y: 7.167212E-11, z: -0}
+        outSlope: {x: -5.5038313E-06, y: 5.736032E-11, z: -0}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.37227425, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -2.86156E-07, z: -0}
+        outSlope: {x: -4.44096E-15, y: -2.8613118E-07, z: -4.3865925E-11}
+        tangentMode: 0
+      - time: 2.333334
+        value: {x: -0.37227416, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: 3.6510564E-06, y: 2.859832E-07, z: -4.575801E-06}
+        outSlope: {x: 1.1389769E-05, y: 2.8614036E-07, z: -4.578088E-06}
+        tangentMode: 0
+      - time: 2.3666668
+        value: {x: -0.372274, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: 5.9401186E-06, y: -4.29148E-07, z: 4.577581E-06}
+        outSlope: {x: -5.9401186E-06, y: -4.2931688E-07, z: 4.579192E-06}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.3722744, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -5.4495445E-08, y: 2.8631698E-07, z: 2.1817421E-09}
+        outSlope: {x: 5.4492318E-08, y: 2.860898E-07, z: 1.7754931E-09}
+        tangentMode: 0
+      - time: 2.5
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: -1.4305019E-07, z: -1.4469893E-09}
+        outSlope: {x: 5.504146E-06, y: -1.4309921E-07, z: 1.5118177E-09}
+        tangentMode: 0
+      - time: 2.6000004
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -1.798385E-06, y: 1.430503E-07, z: -0}
+        outSlope: {x: -7.792999E-06, y: 1.4312181E-07, z: -2.1798323E-10}
+        tangentMode: 0
+      - time: 2.666666
+        value: {x: -0.37227425, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 7.302531E-06, y: 1.4297322E-07, z: 2.2956193E-09}
+        outSlope: {x: -5.885286E-06, y: 1.4294055E-07, z: 1.6999497E-09}
+        tangentMode: 0
+      - time: 2.7666664
+        value: {x: -0.37227392, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 9.591384E-06, y: -4.2927022E-07, z: -1.8249485E-09}
+        outSlope: {x: -4.141734E-06, y: -4.2918074E-07, z: 1.1986868E-09}
+        tangentMode: 0
+      - time: 2.9666672
+        value: {x: -0.37227425, y: 0, z: 0}
+        inSlope: {x: -5.885286E-06, y: 2.8604734E-07, z: -0}
+        outSlope: {x: -4.44096E-15, y: 2.8618328E-07, z: -0}
+        tangentMode: 0
+      - time: 3.2000008
+        value: {x: -0.37227425, y: 9.536743E-09, z: 0}
+        inSlope: {x: -5.9397785E-06, y: -5.8015818E-11, z: -4.5774677E-06}
+        outSlope: {x: 1.8528805E-06, y: -7.663077E-11, z: -4.580806E-06}
+        tangentMode: 0
+      - time: 3.2333336
+        value: {x: -0.37227407, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 1.8528805E-06, y: -1.4308422E-07, z: 2.2875763E-06}
+        outSlope: {x: -1.8528805E-06, y: -1.4304175E-07, z: 2.2917334E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -1.1334625E-05, y: 2.8597887E-07, z: -9.861237E-10}
+        outSlope: {x: -5.504146E-06, y: 2.8610995E-07, z: -1.3086919E-09}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.38255692, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -7.152509E-08, z: -2.288803E-06}
+        outSlope: {x: -5.885623E-06, y: -7.154961E-08, z: -2.2895583E-06}
+        tangentMode: 0
+      - time: 0.20000076
+        value: {x: -0.38255668, y: 2.3841857E-09, z: 3.0517577E-07}
+        inSlope: {x: -1.7982821E-06, y: -3.5775933E-08, z: -1.8565062E-09}
+        outSlope: {x: 2.1798623E-06, y: -3.579936E-08, z: -2.4521847E-09}
+        tangentMode: 0
+      - time: 0.43333244
+        value: {x: -0.38255677, y: 0, z: 0}
+        inSlope: {x: 5.504146E-06, y: -7.1528454E-08, z: 2.2889105E-06}
+        outSlope: {x: -1.8527744E-06, y: -7.149099E-08, z: 2.287591E-06}
+        tangentMode: 0
+      - time: 1
+        value: {x: -0.38255677, y: -9.536743E-09, z: 1.5258789E-07}
+        inSlope: {x: 1.8528805E-06, y: 3.569187E-08, z: 7.5590884E-10}
+        outSlope: {x: -8.88192E-15, y: 3.5843712E-08, z: -7.5590884E-10}
+        tangentMode: 0
+      - time: 1.1333332
+        value: {x: -0.38255692, y: 2.3841857E-09, z: 3.0517577E-07}
+        inSlope: {x: -5.9401186E-06, y: 2.1459503E-07, z: 1.6683832E-09}
+        outSlope: {x: 5.9401186E-06, y: 2.1462661E-07, z: -1.3552522E-09}
+        tangentMode: 0
+      - time: 1.333334
+        value: {x: -0.38255692, y: 1.1920928E-08, z: 0}
+        inSlope: {x: -1.1389118E-05, y: 2.8598208E-07, z: -0}
+        outSlope: {x: -4.0872383E-06, y: 2.8612777E-07, z: -0}
+        tangentMode: 0
+      - time: 1.7000008
+        value: {x: -0.38255706, y: -4.7683715E-09, z: -1.5258789E-07}
+        inSlope: {x: 5.0750923E-15, y: -7.151999E-08, z: -4.575518E-06}
+        outSlope: {x: -5.0753825E-15, y: -7.158379E-08, z: -4.5781658E-06}
+        tangentMode: 0
+      - time: 1.9333324
+        value: {x: -0.38255692, y: -9.536743E-09, z: 0}
+        inSlope: {x: 9.536889E-06, y: 2.860596E-07, z: -2.2891243E-06}
+        outSlope: {x: 1.1389118E-05, y: 2.8590992E-07, z: -2.287591E-06}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.38255692, y: -9.536743E-09, z: 1.5258789E-07}
+        inSlope: {x: -1.9032686E-15, y: -1.4301841E-07, z: 2.2898303E-06}
+        outSlope: {x: -4.44096E-15, y: -1.4309813E-07, z: 2.2887257E-06}
+        tangentMode: 0
+      - time: 2.6000004
+        value: {x: -0.38255677, y: 0, z: 0}
+        inSlope: {x: -3.8065373E-15, y: 1.6212094E-11, z: -4.7064475E-10}
+        outSlope: {x: -8.88192E-15, y: -4.112075E-11, z: 1.2080904E-09}
+        tangentMode: 0
+      - time: 3.1000004
+        value: {x: -0.38255692, y: 7.152557E-09, z: -1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: -1.0730014E-07, z: 2.288708E-06}
+        outSlope: {x: 1.8528805E-06, y: -1.0729848E-07, z: 2.2897304E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.38255692, y: 0, z: 0}
+        inSlope: {x: 7.302113E-06, y: -7.154996E-08, z: -6.779024E-11}
+        outSlope: {x: 4.0872383E-06, y: -7.161941E-08, z: 1.6141018E-10}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.38255686, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -1.4305019E-07, z: -0}
+        outSlope: {x: -5.885623E-06, y: -1.4309691E-07, z: -0}
+        tangentMode: 0
+      - time: 0.1333332
+        value: {x: -0.38255683, y: -2.3841857E-09, z: 0}
+        inSlope: {x: 1.1389769E-05, y: 3.5745316E-08, z: -4.5776364E-06}
+        outSlope: {x: -4.44096E-15, y: 3.5783433E-08, z: -4.5789448E-06}
+        tangentMode: 0
+      - time: 0.16666603
+        value: {x: -0.38255683, y: 2.3841857E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: 7.156588E-08, z: 4.5754614E-06}
+        outSlope: {x: 5.885286E-06, y: 7.152024E-08, z: 4.574102E-06}
+        tangentMode: 0
+      - time: 0.20000076
+        value: {x: -0.38255692, y: 2.3841857E-09, z: 3.0517577E-07}
+        inSlope: {x: 5.885286E-06, y: -1.0728147E-07, z: 9.151036E-06}
+        outSlope: {x: 1.8528805E-06, y: -1.0736116E-07, z: 9.1563315E-06}
+        tangentMode: 0
+      - time: 0.23333359
+        value: {x: -0.38255677, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 1.8528805E-06, y: 3.5734118E-08, z: -9.155006E-06}
+        outSlope: {x: -5.9401186E-06, y: 3.5825174E-08, z: -9.159148E-06}
+        tangentMode: 0
+      - time: 0.2666664
+        value: {x: -0.38255692, y: 4.7683715E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.1389769E-05, y: 6.086343E-11, z: -4.581317E-06}
+        outSlope: {x: -4.44096E-15, y: -3.6599095E-11, z: -4.5763913E-06}
+        tangentMode: 0
+      - time: 0.29999924
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -7.161632E-08, z: 3.2030683E-09}
+        outSlope: {x: 5.5038313E-06, y: -7.155342E-08, z: 1.8565062E-09}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -0.38255668, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.449233E-08, y: 3.57309E-08, z: -4.575664E-06}
+        outSlope: {x: -1.3678622E-05, y: 3.5743298E-08, z: -4.5784086E-06}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.38255692, y: -2.3841857E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.9128272E-05, y: -1.0696166E-11, z: 9.15516E-06}
+        outSlope: {x: -1.798385E-06, y: 1.388711E-11, z: 9.158832E-06}
+        tangentMode: 0
+      - time: 0.39999962
+        value: {x: -0.38255683, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 3.6512654E-06, y: 1.7170883E-11, z: 3.9594545E-09}
+        outSlope: {x: -5.885623E-06, y: -5.8443038E-12, z: -1.9798378E-09}
+        tangentMode: 0
+      - time: 0.43333244
+        value: {x: -0.38255677, y: -2.3841857E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 7.150473E-08, z: -4.583898E-06}
+        outSlope: {x: -8.8814115E-15, y: 7.1471504E-08, z: -4.5793295E-06}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: -0.38255683, y: 0, z: 1.5258789E-07}
+        inSlope: {x: -3.6512654E-06, y: -1.07312644E-07, z: -2.2881077E-06}
+        outSlope: {x: 5.885623E-06, y: -1.0729895E-07, z: -2.2903725E-06}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -0.38255683, y: 4.7683715E-09, z: -1.5258789E-07}
+        inSlope: {x: 1.5041035E-05, y: -7.1569175E-08, z: -2.2917347E-06}
+        outSlope: {x: 7.302113E-06, y: -7.152247E-08, z: -2.2894862E-06}
+        tangentMode: 0
+      - time: 1
+        value: {x: -0.38255683, y: 4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: -1.1389769E-05, y: -2.5033788E-07, z: 2.2902796E-06}
+        outSlope: {x: 5.885623E-06, y: -2.5042652E-07, z: 2.2881093E-06}
+        tangentMode: 0
+      - time: 1.0666676
+        value: {x: -0.38255683, y: 1.9073486E-08, z: -1.5258789E-07}
+        inSlope: {x: -5.885286E-06, y: 2.1434961E-07, z: -2.2868244E-06}
+        outSlope: {x: 7.302531E-06, y: 2.1444588E-07, z: -2.28739E-06}
+        tangentMode: 0
+      - time: 1.333334
+        value: {x: -0.3825566, y: 4.7683715E-09, z: 0}
+        inSlope: {x: 3.7055488E-06, y: 1.0716453E-07, z: -4.5765805E-06}
+        outSlope: {x: -3.705761E-06, y: 1.071635E-07, z: -4.5792294E-06}
+        tangentMode: 0
+      - time: 1.7000008
+        value: {x: -0.38255668, y: -4.7683715E-09, z: 0}
+        inSlope: {x: 1.1389118E-05, y: 3.5762181E-07, z: -2.2887339E-06}
+        outSlope: {x: -4.0872383E-06, y: 3.5787681E-07, z: -2.2903093E-06}
+        tangentMode: 0
+      - time: 1.8999996
+        value: {x: -0.38255692, y: -9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: -1.9032686E-15, y: -6.439979E-07, z: 2.1944493E-10}
+        outSlope: {x: 9.591384E-06, y: -6.437393E-07, z: 9.433553E-11}
+        tangentMode: 0
+      - time: 2.1333332
+        value: {x: -0.38255683, y: -1.66893E-08, z: 1.5258789E-07}
+        inSlope: {x: 7.302531E-06, y: 1.4311472E-07, z: 2.2888166E-06}
+        outSlope: {x: -5.885623E-06, y: 1.4304806E-07, z: 2.2894717E-06}
+        tangentMode: 0
+      - time: 2.166666
+        value: {x: -0.38255677, y: -1.66893E-08, z: 3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 5.0068223E-07, z: -2.2877366E-06}
+        outSlope: {x: -4.087004E-06, y: 5.004739E-07, z: -2.2870497E-06}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.38255677, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 1.1389769E-05, y: -1.4308962E-07, z: 2.2906547E-06}
+        outSlope: {x: -4.359728E-07, y: -1.4305655E-07, z: 2.2881386E-06}
+        tangentMode: 0
+      - time: 2.333334
+        value: {x: -0.38255692, y: 4.7683715E-09, z: -1.5258789E-07}
+        inSlope: {x: -9.590835E-06, y: -4.0923362E-11, z: -2.2871154E-06}
+        outSlope: {x: -4.44096E-15, y: -6.391709E-11, z: -2.287733E-06}
+        tangentMode: 0
+      - time: 2.5333328
+        value: {x: -0.38255677, y: 9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: -9.536889E-06, y: -1.0728001E-07, z: -2.2887316E-06}
+        outSlope: {x: -1.8527744E-06, y: -1.0724081E-07, z: -2.2879526E-06}
+        tangentMode: 0
+      - time: 2.5666676
+        value: {x: -0.38255692, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.8527744E-06, y: -3.2178625E-07, z: 1.0065313E-09}
+        outSlope: {x: 5.885623E-06, y: -3.2198665E-07, z: 8.755806E-10}
+        tangentMode: 0
+      - time: 2.7333336
+        value: {x: -0.38255668, y: 1.1920928E-08, z: 0}
+        inSlope: {x: 9.591384E-06, y: 3.5824907E-08, z: -2.288794E-06}
+        outSlope: {x: 1.798385E-06, y: 3.567625E-08, z: -2.2898284E-06}
+        tangentMode: 0
+      - time: 3.2333336
+        value: {x: -0.38255692, y: 9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: 3.5809062E-08, z: -2.289948E-06}
+        outSlope: {x: -1.798385E-06, y: 3.570341E-08, z: -2.2880874E-06}
+        tangentMode: 0
+      - time: 3.2999992
+        value: {x: -0.3825568, y: 4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: -2.9428115E-06, y: 5.000734E-11, z: 2.2671027E-09}
+        outSlope: {x: -3.6510564E-06, y: 3.194852E-11, z: 1.8574806E-09}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.38255686, y: 0, z: 0}
+        inSlope: {x: 1.7982821E-06, y: 2.868016E-11, z: -4.575662E-06}
+        outSlope: {x: 8.4469575E-06, y: 4.0896623E-11, z: -4.5777592E-06}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13/CAT14
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: -0.116128124}
+        inSlope: {x: -0, y: -8.940637E-09, z: -1.4274515E-15}
+        outSlope: {x: 3.048559E-11, y: -8.943587E-09, z: -3.33072E-15}
+        tangentMode: 0
+      - time: 0.46666718
+        value: {x: 1.5258789E-07, y: 5.9604643E-10, z: -0.11612814}
+        inSlope: {x: 2.28714E-06, y: -3.01444E-12, z: 1.4713215E-06}
+        outSlope: {x: 2.2879285E-06, y: -4.175936E-12, z: -2.22048E-15}
+        tangentMode: 0
+      - time: 0.79999924
+        value: {x: 1.5258789E-07, y: 0, z: -0.116128154}
+        inSlope: {x: 1.2260923E-09, y: 4.478048E-09, z: -4.6322012E-07}
+        outSlope: {x: 9.287403E-10, y: 4.4741775E-09, z: -1.4713215E-06}
+        tangentMode: 0
+      - time: 1.166666
+        value: {x: 1.5258789E-07, y: -1.1920929E-09, z: -0.11612814}
+        inSlope: {x: 9.869273E-10, y: -7.090228E-24, z: -9.516343E-16}
+        outSlope: {x: 7.833214E-10, y: 1.5799524E-12, z: -1.4713215E-06}
+        tangentMode: 0
+      - time: 1.8999996
+        value: {x: -0, y: -1.1920929E-09, z: -0.116128154}
+        inSlope: {x: -0, y: -1.7888516E-08, z: -2.8474421E-06}
+        outSlope: {x: -4.814224E-11, y: -1.7880156E-08, z: -2.22048E-15}
+        tangentMode: 0
+      - time: 2.333334
+        value: {x: 1.5258789E-07, y: -5.9604643E-10, z: -0.11612814}
+        inSlope: {x: -2.2886798E-06, y: 8.940155E-09, z: -9.515798E-16}
+        outSlope: {x: -2.2898648E-06, y: 8.9447845E-09, z: -2.22048E-15}
+        tangentMode: 0
+      - time: 2.833334
+        value: {x: -0, y: -5.9604643E-10, z: -0.11612814}
+        inSlope: {x: 2.2896659E-06, y: 8.940424E-09, z: -9.515798E-16}
+        outSlope: {x: 2.291659E-06, y: 8.945422E-09, z: -1.4714058E-06}
+        tangentMode: 0
+      - time: 2.8666668
+        value: {x: 3.0517577E-07, y: 0, z: -0.11612812}
+        inSlope: {x: -2.287432E-06, y: 8.943217E-09, z: -1.4714058E-06}
+        outSlope: {x: -2.2913148E-06, y: 8.9411385E-09, z: -3.33072E-15}
+        tangentMode: 0
+      - time: 3.0666676
+        value: {x: 1.5258789E-07, y: 0, z: -0.116128124}
+        inSlope: {x: 4.5751844E-06, y: 8.939837E-09, z: 7.3566076E-07}
+        outSlope: {x: 4.578246E-06, y: 8.946988E-09, z: 7.357029E-07}
+        tangentMode: 0
+      - time: 3.2999992
+        value: {x: -0, y: 0, z: -0.116128124}
+        inSlope: {x: -0, y: 7.3336427E-13, z: -7.357029E-07}
+        outSlope: {x: -0, y: -0, z: -3.3305293E-15}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: -0.116128124}
+        inSlope: {x: -0, y: -0, z: -1.4273697E-15}
+        outSlope: {x: -0, y: -0, z: -3.33072E-15}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.1419612E-14, y: 2.1457527E-07, z: -0}
+        outSlope: {x: -2.664576E-14, y: 2.1464886E-07, z: -3.048559E-11}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -1.3202977, y: -4.7683715E-09, z: -1.5258789E-07}
+        inSlope: {x: -1.1770572E-05, y: 1.4301398E-07, z: -2.287832E-06}
+        outSlope: {x: 1.1771246E-05, y: 1.430909E-07, z: -2.2892043E-06}
+        tangentMode: 0
+      - time: 0.70000076
+        value: {x: -1.320298, y: 9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: 1.1770572E-05, y: -6.389704E-11, z: -9.074972E-22}
+        outSlope: {x: -1.1771246E-05, y: -8.244503E-11, z: -1.8703068E-10}
+        tangentMode: 0
+      - time: 1.5333328
+        value: {x: -1.3202978, y: 0, z: 0}
+        inSlope: {x: 2.6376307E-05, y: -1.4309164E-07, z: -0}
+        outSlope: {x: -2.3541144E-05, y: -1.4302242E-07, z: 4.1582467E-11}
+        tangentMode: 0
+      - time: 2.3999996
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.1419612E-14, y: -7.155748E-08, z: -0}
+        outSlope: {x: -2.664576E-14, y: -7.152212E-08, z: -4.814224E-11}
+        tangentMode: 0
+      - time: 2.7999992
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 1.5258789E-07}
+        inSlope: {x: -1.1419612E-14, y: -7.1560414E-08, z: 2.2901218E-06}
+        outSlope: {x: -2.6644235E-14, y: -7.152295E-08, z: 2.2885451E-06}
+        tangentMode: 0
+      - time: 2.9333324
+        value: {x: -1.3202978, y: 1.4305114E-08, z: -3.0517577E-07}
+        inSlope: {x: -1.1419612E-14, y: 7.16917E-08, z: -2.8194929E-09}
+        outSlope: {x: -2.6644235E-14, y: 7.160557E-08, z: -2.0130626E-09}
+        tangentMode: 0
+      - time: 3.0666676
+        value: {x: -1.3202981, y: 0, z: 1.5258789E-07}
+        inSlope: {x: 1.1770572E-05, y: -2.1452092E-07, z: -1.0070185E-09}
+        outSlope: {x: 1.9182768E-05, y: -2.1467362E-07, z: -1.7313827E-09}
+        tangentMode: 0
+      - time: 3.1333332
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 1.1771246E-05, y: 7.155513E-08, z: 2.2905394E-06}
+        outSlope: {x: 1.1771246E-05, y: 7.1524425E-08, z: 2.2881184E-06}
+        tangentMode: 0
+      - time: 3.2000008
+        value: {x: -1.320298, y: 0, z: -1.5258789E-07}
+        inSlope: {x: -7.612638E-15, y: 7.149394E-08, z: -2.286971E-06}
+        outSlope: {x: -1.1771246E-05, y: 7.152797E-08, z: -2.2876695E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -1.3202978, y: -4.7683715E-09, z: 0}
+        inSlope: {x: 2.3541144E-05, y: -2.1454369E-07, z: -0}
+        outSlope: {x: -1.1771246E-05, y: -2.1466923E-07, z: -0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.37227416, y: 0, z: 1.5258789E-07}
+        inSlope: {x: -9.536889E-06, y: -0, z: -2.2887991E-06}
+        outSlope: {x: -1.1389769E-05, y: -0, z: -2.2895572E-06}
+        tangentMode: 0
+      - time: 0.2666664
+        value: {x: -0.37227416, y: 0, z: 0}
+        inSlope: {x: -3.6512654E-06, y: 2.861042E-07, z: -4.5776674E-06}
+        outSlope: {x: 5.885623E-06, y: 2.8617126E-07, z: -4.578695E-06}
+        tangentMode: 0
+      - time: 0.29999924
+        value: {x: -0.37227425, y: 1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: 2.8626522E-07, z: -2.4521847E-09}
+        outSlope: {x: -5.885286E-06, y: 2.860801E-07, z: -1.8574806E-09}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.372274, y: 0, z: 0}
+        inSlope: {x: 5.9401186E-06, y: -2.8618294E-07, z: -4.5775837E-06}
+        outSlope: {x: -9.591384E-06, y: -2.860952E-07, z: -4.579418E-06}
+        tangentMode: 0
+      - time: 0.39999962
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: -2.860925E-07, z: -1.9824884E-09}
+        outSlope: {x: 7.792999E-06, y: -2.8615338E-07, z: 1.0365995E-09}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: -0.372274, y: 0, z: 0}
+        inSlope: {x: -1.798385E-06, y: 2.8609654E-07, z: -4.577606E-06}
+        outSlope: {x: -5.504146E-06, y: 2.8619843E-07, z: -4.579175E-06}
+        tangentMode: 0
+      - time: 0.5333328
+        value: {x: -0.37227425, y: 1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: -5.4495448E-08, y: 1.3362995E-10, z: -2.1380793E-09}
+        outSlope: {x: 1.8527744E-06, y: 9.640118E-11, z: -1.6263552E-09}
+        tangentMode: 0
+      - time: 0.56666756
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: 1.8527744E-06, y: -2.8594903E-07, z: -2.2538802E-09}
+        outSlope: {x: -1.8528805E-06, y: -2.8611382E-07, z: -3.0380314E-09}
+        tangentMode: 0
+      - time: 0.6000004
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.8528805E-06, y: -6.01778E-12, z: -9.422639E-10}
+        outSlope: {x: 9.591384E-06, y: -0, z: 1.9824884E-09}
+        tangentMode: 0
+      - time: 0.7666664
+        value: {x: -0.37227392, y: 0, z: 0}
+        inSlope: {x: 3.705761E-06, y: 2.861042E-07, z: -0}
+        outSlope: {x: -9.591384E-06, y: 2.8616577E-07, z: 4.3865925E-11}
+        tangentMode: 0
+      - time: 0.83333397
+        value: {x: -0.37227407, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: -2.8587277E-07, z: -1.6999497E-09}
+        outSlope: {x: -5.504146E-06, y: -2.8596662E-07, z: -2.2956193E-09}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 9.536889E-06, y: -0, z: -2.6087499E-09}
+        outSlope: {x: 1.8527744E-06, y: -0, z: -2.0130626E-09}
+        tangentMode: 0
+      - time: 1.0333328
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: -1.324265E-05, y: -0, z: -0}
+        outSlope: {x: -3.5965643E-06, y: -5.1978083E-12, z: 8.316493E-11}
+        tangentMode: 0
+      - time: 1.1000004
+        value: {x: -0.37227425, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: -6.478747E-11, z: 1.0365995E-09}
+        outSlope: {x: 1.8528805E-06, y: 1.2390552E-10, z: -1.7640179E-09}
+        tangentMode: 0
+      - time: 1.166666
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -3.6512654E-06, y: -2.0176272E-11, z: -1.9738546E-09}
+        outSlope: {x: 5.885286E-06, y: -8.47378E-12, z: -1.6999497E-09}
+        tangentMode: 0
+      - time: 1.2999992
+        value: {x: -0.37227425, y: -3.8146972E-08, z: 3.0517577E-07}
+        inSlope: {x: -1.5041035E-05, y: -1.527946E-10, z: 2.4521847E-09}
+        outSlope: {x: -5.885286E-06, y: -1.04208295E-10, z: 1.6692816E-09}
+        tangentMode: 0
+      - time: 1.3666668
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: 5.722808E-07, z: -1.3453191E-09}
+        outSlope: {x: -4.44096E-15, y: 5.7231574E-07, z: 1.6683832E-09}
+        tangentMode: 0
+      - time: 1.5666676
+        value: {x: -0.372274, y: -1.9073486E-08, z: 0}
+        inSlope: {x: -8.8814115E-15, y: 2.8605965E-07, z: -0}
+        outSlope: {x: 1.798385E-06, y: 2.8627684E-07, z: -0}
+        tangentMode: 0
+      - time: 1.666666
+        value: {x: -0.37227407, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 1.1389769E-05, y: -0, z: -2.2956193E-09}
+        outSlope: {x: -4.087004E-06, y: 8.47378E-12, z: -1.6999497E-09}
+        tangentMode: 0
+      - time: 1.7666664
+        value: {x: -0.37227416, y: -1.9073486E-08, z: 0}
+        inSlope: {x: -5.885623E-06, y: -5.724465E-07, z: -4.5776674E-06}
+        outSlope: {x: 4.0872383E-06, y: -5.721903E-07, z: -4.578695E-06}
+        tangentMode: 0
+      - time: 1.7999992
+        value: {x: -0.37227416, y: -1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: 9.536889E-06, y: 2.8615875E-07, z: -2.4521847E-09}
+        outSlope: {x: 1.1389118E-05, y: 2.859874E-07, z: -1.8574806E-09}
+        tangentMode: 0
+      - time: 2
+        value: {x: -0.37227407, y: 1.9073486E-08, z: 0}
+        inSlope: {x: -3.8065373E-15, y: 9.4488604E-11, z: -0}
+        outSlope: {x: -9.591384E-06, y: -9.4488604E-11, z: -0}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.37227425, y: 0, z: 0}
+        inSlope: {x: 5.885623E-06, y: -2.8611382E-07, z: -4.577821E-06}
+        outSlope: {x: -1.7982821E-06, y: -2.859489E-07, z: -4.575182E-06}
+        tangentMode: 0
+      - time: 2.4666672
+        value: {x: -0.37227416, y: -1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: 3.6510564E-06, y: 9.646208E-11, z: 1.5433933E-09}
+        outSlope: {x: -5.885623E-06, y: 1.5040065E-10, z: 2.1380793E-09}
+        tangentMode: 0
+      - time: 2.6333332
+        value: {x: -0.37227392, y: 0, z: 0}
+        inSlope: {x: 1.907376E-06, y: -0, z: -0}
+        outSlope: {x: -7.792999E-06, y: -0, z: -8.552627E-12}
+        tangentMode: 0
+      - time: 2.7000008
+        value: {x: -0.37227407, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 7.302113E-06, y: -0, z: -1.8565062E-09}
+        outSlope: {x: -5.449545E-08, y: -0, z: -2.4521847E-09}
+        tangentMode: 0
+      - time: 2.8999996
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -5.885623E-06, y: 1.3656941E-11, z: -0}
+        outSlope: {x: 5.885623E-06, y: -0, z: -0}
+        tangentMode: 0
+      - time: 3.1000004
+        value: {x: -0.37227425, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: 2.8608858E-07, z: 1.0365995E-09}
+        outSlope: {x: -3.6512654E-06, y: 2.8624362E-07, z: -1.9824884E-09}
+        tangentMode: 0
+      - time: 3.2999992
+        value: {x: -0.37227416, y: 0, z: 1.5258789E-07}
+        inSlope: {x: -1.9032686E-15, y: -0, z: 2.2899333E-06}
+        outSlope: {x: -4.4407058E-15, y: -1.1749752E-11, z: 2.2886409E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.37227416, y: 0, z: 1.5258789E-07}
+        inSlope: {x: -1.9031596E-15, y: -2.8609367E-07, z: -2.2886798E-06}
+        outSlope: {x: -1.798385E-06, y: -2.862332E-07, z: -2.290028E-06}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.37227392, y: 0, z: 0}
+        inSlope: {x: -1.0785188E-14, y: -0, z: 2.288803E-06}
+        outSlope: {x: -3.705761E-06, y: -0, z: 2.2895874E-06}
+        tangentMode: 0
+      - time: 0.1333332
+        value: {x: -0.3722743, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.324265E-05, y: -0, z: -1.6683832E-09}
+        outSlope: {x: -3.59677E-06, y: -0, z: 1.3552522E-09}
+        tangentMode: 0
+      - time: 0.2666664
+        value: {x: -0.37227407, y: -9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: 1.5041035E-05, y: -5.702964E-11, z: 1.8249485E-09}
+        outSlope: {x: 1.8528805E-06, y: 3.7458963E-11, z: -1.1532375E-09}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -0.37227386, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.1334625E-05, y: 4.23689E-12, z: 4.575664E-06}
+        outSlope: {x: -1.3297145E-05, y: -0, z: 4.5784086E-06}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.3722744, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.3297145E-05, y: -0, z: -9.15516E-06}
+        outSlope: {x: -3.59677E-06, y: -0, z: -9.158717E-06}
+        tangentMode: 0
+      - time: 0.39999962
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 7.302531E-06, y: -0, z: -4.58166E-06}
+        outSlope: {x: 5.885623E-06, y: 3.00889E-12, z: -4.5763795E-06}
+        tangentMode: 0
+      - time: 0.46666718
+        value: {x: -0.37227425, y: 9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: -4.823104E-11, z: -1.4549096E-09}
+        outSlope: {x: -3.6512654E-06, y: -6.681498E-11, z: -2.4064104E-09}
+        tangentMode: 0
+      - time: 0.5333328
+        value: {x: -0.372274, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 3.705761E-06, y: 8.450056E-12, z: 4.580138E-06}
+        outSlope: {x: 1.7982821E-06, y: -0, z: 4.5774505E-06}
+        tangentMode: 0
+      - time: 0.56666756
+        value: {x: -0.37227407, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -3.6510564E-06, y: -0, z: -4.577191E-06}
+        outSlope: {x: -8.88192E-15, y: -0, z: -4.5804295E-06}
+        tangentMode: 0
+      - time: 0.70000076
+        value: {x: -0.37227407, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -5.5038313E-06, y: -0, z: -1.8565062E-09}
+        outSlope: {x: -8.88192E-15, y: -0, z: -2.4521847E-09}
+        tangentMode: 0
+      - time: 0.8666668
+        value: {x: -0.37227386, y: -9.536743E-09, z: 0}
+        inSlope: {x: 7.3570263E-06, y: -2.86226E-07, z: 4.577575E-06}
+        outSlope: {x: -4.9046827E-07, y: -2.860468E-07, z: 4.579418E-06}
+        tangentMode: 0
+      - time: 0.8999996
+        value: {x: -0.372274, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.683942E-05, y: 8.231255E-11, z: 1.9824884E-09}
+        outSlope: {x: -9.591384E-06, y: -2.9415297E-11, z: -9.422639E-10}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -0.37227425, y: -9.536743E-09, z: 0}
+        inSlope: {x: -9.591384E-06, y: -9.4867426E-11, z: -3.0380314E-09}
+        outSlope: {x: -4.4407058E-15, y: -7.048958E-11, z: -2.255017E-09}
+        tangentMode: 0
+      - time: 0.9666672
+        value: {x: -0.37227425, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.9031596E-15, y: -5.0818526E-11, z: -1.6268424E-09}
+        outSlope: {x: -4.44096E-15, y: -6.677945E-11, z: -2.1380793E-09}
+        tangentMode: 0
+      - time: 1.166666
+        value: {x: -0.37227425, y: 0, z: 0}
+        inSlope: {x: 5.885623E-06, y: -1.0088136E-11, z: -0}
+        outSlope: {x: -5.885286E-06, y: -0, z: -0}
+        tangentMode: 0
+      - time: 1.2666664
+        value: {x: -0.37227446, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.4495437E-08, y: 1.4310913E-07, z: -4.5794923E-06}
+        outSlope: {x: -3.978247E-06, y: 1.4304254E-07, z: -4.577494E-06}
+        tangentMode: 0
+      - time: 1.2999992
+        value: {x: -0.372274, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: 1.471403E-06, y: -5.722356E-07, z: 4.57817E-06}
+        outSlope: {x: -4.141497E-06, y: -5.719279E-07, z: 4.5754227E-06}
+        tangentMode: 0
+      - time: 1.3666668
+        value: {x: -0.37227416, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 4.2931754E-07, z: -4.578938E-06}
+        outSlope: {x: 5.885623E-06, y: 4.290943E-07, z: -4.5777447E-06}
+        tangentMode: 0
+      - time: 1.3999996
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: 1.4296401E-07, z: 4.577914E-06}
+        outSlope: {x: -5.885623E-06, y: 1.4311213E-07, z: 4.578552E-06}
+        tangentMode: 0
+      - time: 1.5
+        value: {x: -0.37227425, y: 0, z: 0}
+        inSlope: {x: -9.536889E-06, y: -2.8619465E-07, z: 4.577606E-06}
+        outSlope: {x: -1.1389769E-05, y: -2.8610415E-07, z: 4.579237E-06}
+        tangentMode: 0
+      - time: 1.5333328
+        value: {x: -0.3722744, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -5.9401186E-06, y: 2.8612493E-07, z: -4.5755883E-06}
+        outSlope: {x: 5.9397785E-06, y: 2.859993E-07, z: -4.574362E-06}
+        tangentMode: 0
+      - time: 1.5666676
+        value: {x: -0.37227425, y: 1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: 1.1389118E-05, y: 2.859641E-07, z: -4.573169E-06}
+        outSlope: {x: -4.359728E-07, y: 2.8616697E-07, z: -4.575638E-06}
+        tangentMode: 0
+      - time: 1.6333332
+        value: {x: -0.3722744, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: -5.7241294E-07, z: 1.5532069E-09}
+        outSlope: {x: -5.885623E-06, y: -5.7219654E-07, z: -1.3552522E-09}
+        tangentMode: 0
+      - time: 1.7666664
+        value: {x: -0.37227425, y: -9.536743E-09, z: 0}
+        inSlope: {x: 3.6512654E-06, y: 1.4310896E-07, z: 4.5776674E-06}
+        outSlope: {x: -5.885623E-06, y: 1.4305111E-07, z: 4.5786524E-06}
+        tangentMode: 0
+      - time: 1.7999992
+        value: {x: -0.37227416, y: -9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 2.8610032E-07, z: -4.575338E-06}
+        outSlope: {x: 5.885286E-06, y: 2.859639E-07, z: -4.5733796E-06}
+        tangentMode: 0
+      - time: 1.833334
+        value: {x: -0.37227425, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: 5.885286E-06, y: -1.0638896E-10, z: 3.5367789E-09}
+        outSlope: {x: -5.885623E-06, y: -1.737939E-10, z: 4.914952E-09}
+        tangentMode: 0
+      - time: 1.8666668
+        value: {x: -0.37227416, y: -9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: 1.4296393E-07, z: 4.5803004E-06}
+        outSlope: {x: -1.8528805E-06, y: 1.4321101E-07, z: 4.5759703E-06}
+        tangentMode: 0
+      - time: 1.8999996
+        value: {x: -0.3722743, y: 1.9073486E-08, z: 0}
+        inSlope: {x: -1.8528805E-06, y: 2.8630566E-07, z: -4.580113E-06}
+        outSlope: {x: 5.9401186E-06, y: 2.8605908E-07, z: -4.5776096E-06}
+        tangentMode: 0
+      - time: 1.9666672
+        value: {x: -0.37227416, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -9.536343E-06, y: -1.4300221E-07, z: 1.5433933E-09}
+        outSlope: {x: -1.1389769E-05, y: -1.4305402E-07, z: 1.8666624E-09}
+        tangentMode: 0
+      - time: 2.0333328
+        value: {x: -0.37227407, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 5.504146E-06, y: -0, z: 1.8702355E-09}
+        outSlope: {x: -4.087004E-06, y: -0, z: 1.6263552E-09}
+        tangentMode: 0
+      - time: 2.0666676
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -9.536343E-06, y: -0, z: 2.2538802E-09}
+        outSlope: {x: -1.8528805E-06, y: -2.672859E-11, z: 3.4660137E-09}
+        tangentMode: 0
+      - time: 2.1000004
+        value: {x: -0.37227425, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.8528805E-06, y: 2.860946E-07, z: -4.5765682E-06}
+        outSlope: {x: -4.44096E-15, y: 2.862503E-07, z: -4.5818792E-06}
+        tangentMode: 0
+      - time: 2.1333332
+        value: {x: -0.37227425, y: 1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: -1.4294719E-07, z: -4.5810843E-06}
+        outSlope: {x: 9.591384E-06, y: -1.4317642E-07, z: -4.5762245E-06}
+        tangentMode: 0
+      - time: 2.166666
+        value: {x: -0.372274, y: -9.536743E-09, z: 0}
+        inSlope: {x: 9.591384E-06, y: -2.8634557E-07, z: 4.5806983E-06}
+        outSlope: {x: -3.7055488E-06, y: -2.8615116E-07, z: 4.5776337E-06}
+        tangentMode: 0
+      - time: 2.2333336
+        value: {x: -0.37227407, y: -9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: 9.591384E-06, y: -3.6038672E-11, z: 1.1977124E-09}
+        outSlope: {x: -4.0872383E-06, y: 5.7060093E-11, z: -1.825923E-09}
+        tangentMode: 0
+      - time: 2.3999996
+        value: {x: -0.3722743, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -5.9401186E-06, y: -1.4310815E-07, z: 4.5796787E-06}
+        outSlope: {x: 5.4495445E-08, y: -1.4303824E-07, z: 4.577416E-06}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.37227407, y: -1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: 5.504146E-06, y: 4.2918424E-07, z: -4.5782476E-06}
+        outSlope: {x: -4.087004E-06, y: 4.2894575E-07, z: -4.5754196E-06}
+        tangentMode: 0
+      - time: 2.5666676
+        value: {x: -0.372274, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: -7.048958E-11, z: 2.014037E-09}
+        outSlope: {x: 5.885623E-06, y: -9.4867426E-11, z: 3.0357576E-09}
+        tangentMode: 0
+      - time: 2.6000004
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: 5.885623E-06, y: -2.9415297E-11, z: 9.412895E-10}
+        outSlope: {x: -9.591384E-06, y: 5.511541E-11, z: -2.1967361E-09}
+        tangentMode: 0
+      - time: 2.6333332
+        value: {x: -0.3722743, y: 9.536743E-09, z: -3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: 2.8615804E-07, z: -1.7770629E-09}
+        outSlope: {x: -1.798385E-06, y: 2.8614105E-07, z: 1.3552522E-09}
+        tangentMode: 0
+      - time: 2.7666664
+        value: {x: -0.37227407, y: 0, z: 0}
+        inSlope: {x: -5.885623E-06, y: -2.861042E-07, z: -0}
+        outSlope: {x: 5.885623E-06, y: -2.8616844E-07, z: 4.3865925E-11}
+        tangentMode: 0
+      - time: 2.833334
+        value: {x: -0.37227416, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -1.9031596E-15, y: 2.8597887E-07, z: -1.6999497E-09}
+        outSlope: {x: 3.6512654E-06, y: 2.8608977E-07, z: -2.6173839E-09}
+        tangentMode: 0
+      - time: 2.8999996
+        value: {x: -0.3722743, y: 1.9073486E-08, z: 3.0517577E-07}
+        inSlope: {x: -5.449545E-08, y: 1.4317688E-07, z: 4.579897E-06}
+        outSlope: {x: 3.705761E-06, y: 1.430117E-07, z: 4.577416E-06}
+        tangentMode: 0
+      - time: 2.9333324
+        value: {x: -0.372274, y: 9.536743E-09, z: 3.0517577E-07}
+        inSlope: {x: 3.705761E-06, y: -2.862224E-07, z: -4.5782476E-06}
+        outSlope: {x: -3.7055488E-06, y: -2.860419E-07, z: -4.5754196E-06}
+        tangentMode: 0
+      - time: 3.0666676
+        value: {x: -0.37227425, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.885286E-06, y: 1.4298952E-07, z: 2.014037E-09}
+        outSlope: {x: -5.885623E-06, y: 1.4305691E-07, z: 2.6087499E-09}
+        tangentMode: 0
+      - time: 3.1333332
+        value: {x: -0.3722743, y: 0, z: 0}
+        inSlope: {x: -1.8528805E-06, y: -2.8610228E-07, z: -4.5777497E-06}
+        outSlope: {x: -5.885623E-06, y: -2.861835E-07, z: -4.578936E-06}
+        tangentMode: 0
+      - time: 3.166666
+        value: {x: -0.37227425, y: -1.9073486E-08, z: -3.0517577E-07}
+        inSlope: {x: -5.885623E-06, y: -1.434762E-10, z: -2.2956193E-09}
+        outSlope: {x: 5.885286E-06, y: -9.7915176E-11, z: -1.7643295E-09}
+        tangentMode: 0
+      - time: 3.2666664
+        value: {x: -0.37227416, y: 0, z: 3.0517577E-07}
+        inSlope: {x: 3.6512654E-06, y: -2.862287E-07, z: 2.2916468E-06}
+        outSlope: {x: -5.885623E-06, y: -2.8609648E-07, z: 2.28758E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.37227392, y: 0, z: 0}
+        inSlope: {x: 5.9397785E-06, y: -0, z: -1.3558048E-10}
+        outSlope: {x: -5.4495448E-08, y: -0, z: 1.6141018E-10}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.38255683, y: 0, z: 0}
+        inSlope: {x: 9.536889E-06, y: -1.4305019E-07, z: -0}
+        outSlope: {x: 7.302531E-06, y: -1.4309921E-07, z: -0}
+        tangentMode: 0
+      - time: 0.1333332
+        value: {x: -0.38255683, y: 4.7683715E-09, z: 1.5258789E-07}
+        inSlope: {x: 3.6512654E-06, y: -2.1460632E-07, z: 4.5784695E-06}
+        outSlope: {x: -1.798385E-06, y: -2.1461612E-07, z: 4.5782567E-06}
+        tangentMode: 0
+      - time: 0.16666603
+        value: {x: -0.38255677, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 3.6512654E-06, y: -1.4312168E-07, z: -2.287899E-06}
+        outSlope: {x: -5.885286E-06, y: -1.4304477E-07, z: -2.2870497E-06}
+        tangentMode: 0
+      - time: 0.29999924
+        value: {x: -0.38255683, y: 0, z: 0}
+        inSlope: {x: 9.536889E-06, y: -7.152797E-08, z: -4.57779E-06}
+        outSlope: {x: 1.1389118E-05, y: -7.149099E-08, z: -4.5752354E-06}
+        tangentMode: 0
+      - time: 0.33333397
+        value: {x: -0.38255668, y: -4.7683715E-09, z: -3.0517577E-07}
+        inSlope: {x: 5.9397785E-06, y: 2.6561715E-11, z: 4.5791935E-06}
+        outSlope: {x: -9.591384E-06, y: 3.084148E-11, z: 4.582513E-06}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.38255692, y: 0, z: 3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: 1.4307051E-07, z: 6.869076E-06}
+        outSlope: {x: 7.792999E-06, y: 1.4307894E-07, z: 6.8656736E-06}
+        tangentMode: 0
+      - time: 0.39999962
+        value: {x: -0.3825566, y: 4.7683715E-09, z: 1.5258789E-07}
+        inSlope: {x: 1.324265E-05, y: 2.7547553E-11, z: -4.5791244E-06}
+        outSlope: {x: 3.59677E-06, y: -1.4722874E-11, z: -4.5780325E-06}
+        tangentMode: 0
+      - time: 0.70000076
+        value: {x: -0.38255677, y: 9.536743E-09, z: 0}
+        inSlope: {x: 3.7055488E-06, y: -5.8015818E-11, z: -2.2898494E-06}
+        outSlope: {x: -4.0872383E-06, y: -7.663077E-11, z: -2.291721E-06}
+        tangentMode: 0
+      - time: 0.7333336
+        value: {x: -0.38255677, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -9.536889E-06, y: -1.4308422E-07, z: -1.1706838E-09}
+        outSlope: {x: -1.8528805E-06, y: -1.430521E-07, z: 1.9057615E-09}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -0.38255677, y: 0, z: 0}
+        inSlope: {x: -3.59677E-06, y: 7.148097E-08, z: -2.290429E-06}
+        outSlope: {x: -3.7055488E-06, y: 7.145207E-08, z: -2.2887184E-06}
+        tangentMode: 0
+      - time: 1.2333336
+        value: {x: -0.38255692, y: 0, z: 1.5258789E-07}
+        inSlope: {x: -1.1389769E-05, y: 7.154211E-08, z: 2.2893712E-06}
+        outSlope: {x: -4.44096E-15, y: 7.152864E-08, z: 2.2890022E-06}
+        tangentMode: 0
+      - time: 1.6333332
+        value: {x: -0.38255692, y: 0, z: 0}
+        inSlope: {x: -7.302531E-06, y: 7.153088E-08, z: -0}
+        outSlope: {x: 5.9401186E-06, y: 7.154608E-08, z: 4.2763137E-12}
+        tangentMode: 0
+      - time: 1.7666664
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 9.536889E-06, y: -1.4308573E-07, z: 2.2905729E-06}
+        outSlope: {x: 1.8528805E-06, y: -1.430656E-07, z: 2.288177E-06}
+        tangentMode: 0
+      - time: 1.7999992
+        value: {x: -0.38255677, y: -9.536743E-09, z: 1.5258789E-07}
+        inSlope: {x: 1.8528805E-06, y: 7.1495585E-08, z: -2.290497E-06}
+        outSlope: {x: -4.087004E-06, y: 7.14649E-08, z: -2.288924E-06}
+        tangentMode: 0
+      - time: 2.0666676
+        value: {x: -0.38255692, y: 4.7683715E-09, z: 0}
+        inSlope: {x: -1.9031596E-15, y: -1.4304119E-07, z: 6.8650293E-06}
+        outSlope: {x: 4.0872383E-06, y: -1.4314507E-07, z: 6.869772E-06}
+        tangentMode: 0
+      - time: 2.1000004
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 9.536889E-06, y: -7.155604E-08, z: 1.0892893E-09}
+        outSlope: {x: 1.1389769E-05, y: -7.1492146E-08, z: -1.870492E-09}
+        tangentMode: 0
+      - time: 2.2000008
+        value: {x: -0.38255692, y: 0, z: 1.5258789E-07}
+        inSlope: {x: 9.536343E-06, y: 7.149099E-08, z: 4.575518E-06}
+        outSlope: {x: 1.8528805E-06, y: 7.152797E-08, z: 4.5781658E-06}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.9032686E-15, y: -4.0761717E-11, z: -1.5190157E-09}
+        outSlope: {x: 3.7055488E-06, y: -2.774208E-11, z: -1.2465369E-09}
+        tangentMode: 0
+      - time: 2.7999992
+        value: {x: -0.38255692, y: 0, z: 0}
+        inSlope: {x: -1.9032686E-15, y: 7.151623E-08, z: -1.4143411E-09}
+        outSlope: {x: 3.7055488E-06, y: 7.149099E-08, z: -1.2110388E-09}
+        tangentMode: 0
+      - time: 2.8666668
+        value: {x: -0.38255692, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -3.705761E-06, y: -7.154588E-08, z: -2.0320794E-09}
+        outSlope: {x: 4.0872383E-06, y: -7.1522024E-08, z: 2.5545597E-09}
+        tangentMode: 0
+      - time: 3
+        value: {x: -0.38255692, y: 4.7683715E-09, z: -1.5258789E-07}
+        inSlope: {x: -1.9032686E-15, y: 7.159581E-08, z: -2.2895579E-06}
+        outSlope: {x: 4.0872383E-06, y: 7.147694E-08, z: -2.2888316E-06}
+        tangentMode: 0
+      - time: 3.2666664
+        value: {x: -0.38255677, y: 9.536743E-09, z: -1.5258789E-07}
+        inSlope: {x: -3.8065373E-15, y: 6.215659E-11, z: 8.178756E-11}
+        outSlope: {x: -8.88192E-15, y: -3.7458963E-11, z: 2.1506632E-11}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.38255683, y: 0, z: 0}
+        inSlope: {x: 5.885286E-06, y: -4.23689E-12, z: 4.5766487E-06}
+        outSlope: {x: -4.44096E-15, y: -0, z: 4.578908E-06}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.38255686, y: 1.1920928E-08, z: 1.5258789E-07}
+        inSlope: {x: -1.9032686E-15, y: -5.364387E-08, z: -4.577609E-06}
+        outSlope: {x: 7.03005E-06, y: -5.3661438E-08, z: -4.5791153E-06}
+        tangentMode: 0
+      - time: 0.16666603
+        value: {x: -0.38255677, y: 8.34465E-09, z: -3.0517577E-07}
+        inSlope: {x: -1.798385E-06, y: -1.3405905E-07, z: -2.2956193E-09}
+        outSlope: {x: -5.5038313E-06, y: -1.340169E-07, z: -1.6999497E-09}
+        tangentMode: 0
+      - time: 0.2666664
+        value: {x: -0.38255697, y: 4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: -9.591384E-06, y: -7.1501454E-08, z: 1.8249485E-09}
+        outSlope: {x: 7.792999E-06, y: -7.1561495E-08, z: -1.1986868E-09}
+        tangentMode: 0
+      - time: 0.3666668
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 3.0517577E-07}
+        inSlope: {x: 5.885623E-06, y: 7.1524525E-08, z: 2.2901345E-06}
+        outSlope: {x: 4.0872383E-06, y: 7.1550026E-08, z: 2.2880386E-06}
+        tangentMode: 0
+      - time: 0.43333244
+        value: {x: -0.38255677, y: 4.172325E-09, z: 0}
+        inSlope: {x: 5.9401186E-06, y: 1.0732168E-07, z: -1.0897342E-09}
+        outSlope: {x: -1.8527744E-06, y: 1.0724711E-07, z: -1.1275085E-09}
+        tangentMode: 0
+      - time: 0.7666664
+        value: {x: -0.38255683, y: 0, z: 1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: -3.5782424E-08, z: 2.2898303E-06}
+        outSlope: {x: -4.44096E-15, y: -3.5762234E-08, z: 2.2887066E-06}
+        tangentMode: 0
+      - time: 0.83333397
+        value: {x: -0.38255677, y: -1.1920929E-09, z: -3.0517577E-07}
+        inSlope: {x: -5.885286E-06, y: -1.7874223E-08, z: 2.5496811E-09}
+        outSlope: {x: -8.88192E-15, y: -1.7881867E-08, z: 3.4406678E-09}
+        tangentMode: 0
+      - time: 0.93333244
+        value: {x: -0.38255683, y: 4.7683715E-09, z: 0}
+        inSlope: {x: 5.885623E-06, y: 3.5815205E-08, z: -4.5791257E-06}
+        outSlope: {x: -4.4407058E-15, y: 3.5781984E-08, z: -4.5761903E-06}
+        tangentMode: 0
+      - time: 1.333334
+        value: {x: -0.38255692, y: -4.7683715E-09, z: 0}
+        inSlope: {x: -1.8527744E-06, y: 1.60924E-07, z: -2.287831E-06}
+        outSlope: {x: -5.885623E-06, y: 1.6102514E-07, z: -2.289041E-06}
+        tangentMode: 0
+      - time: 1.9333324
+        value: {x: -0.38255683, y: -1.1920929E-09, z: 0}
+        inSlope: {x: -5.885623E-06, y: -3.5795672E-08, z: -2.287391E-06}
+        outSlope: {x: 5.885286E-06, y: -3.577003E-08, z: -2.2864663E-06}
+        tangentMode: 0
+      - time: 1.9666672
+        value: {x: -0.38255692, y: 0, z: -3.0517577E-07}
+        inSlope: {x: 5.885286E-06, y: -6.996015E-12, z: 1.5821133E-09}
+        outSlope: {x: 4.0872383E-06, y: -7.29165E-12, z: 2.1380793E-09}
+        tangentMode: 0
+      - time: 2.1000004
+        value: {x: -0.38255692, y: 0, z: -1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: 4.4304035E-12, z: -2.2892755E-06}
+        outSlope: {x: -1.798385E-06, y: -8.5810005E-12, z: -2.288957E-06}
+        tangentMode: 0
+      - time: 2.2333336
+        value: {x: -0.38255683, y: 1.1920929E-09, z: -1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: -1.7880836E-08, z: -6.867488E-06}
+        outSlope: {x: -4.44096E-15, y: -1.7888627E-08, z: -6.8674935E-06}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.38255683, y: 0, z: -3.0517577E-07}
+        inSlope: {x: -1.9032686E-15, y: -1.7888638E-08, z: -7.456509E-10}
+        outSlope: {x: -5.885623E-06, y: -1.788103E-08, z: 6.1955074E-10}
+        tangentMode: 0
+      - time: 2.3999996
+        value: {x: -0.38255677, y: 2.3841857E-09, z: 0}
+        inSlope: {x: 1.8528805E-06, y: 2.4042546E-11, z: 2.287749E-06}
+        outSlope: {x: -5.9401186E-06, y: -1.214194E-11, z: 2.2896518E-06}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.38255692, y: -1.1920929E-09, z: 3.0517577E-07}
+        inSlope: {x: -1.1389769E-05, y: -5.3681916E-08, z: -2.286087E-06}
+        outSlope: {x: -4.4407058E-15, y: -5.364371E-08, z: -2.2854574E-06}
+        tangentMode: 0
+      - time: 2.7333336
+        value: {x: -0.38255697, y: 1.0728836E-08, z: 0}
+        inSlope: {x: -5.9401186E-06, y: -8.9358096E-08, z: 4.5775223E-06}
+        outSlope: {x: 1.8528805E-06, y: -8.951253E-08, z: 4.579739E-06}
+        tangentMode: 0
+      - time: 2.7666664
+        value: {x: -0.38255683, y: -7.152557E-09, z: 3.0517577E-07}
+        inSlope: {x: 1.8528805E-06, y: -3.219805E-07, z: -2.2870129E-06}
+        outSlope: {x: -5.9401186E-06, y: -3.2187236E-07, z: -2.2905162E-06}
+        tangentMode: 0
+      - time: 3.166666
+        value: {x: -0.38255683, y: -1.1920929E-09, z: -1.5258789E-07}
+        inSlope: {x: 5.885623E-06, y: -1.9671853E-07, z: -2.290028E-06}
+        outSlope: {x: -5.885286E-06, y: -1.9662762E-07, z: -2.2886109E-06}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.38255686, y: 1.1920928E-08, z: 1.5258789E-07}
+        inSlope: {x: 6.5936997E-06, y: -1.788305E-07, z: -4.577364E-06}
+        outSlope: {x: 7.084538E-07, y: -1.7894921E-07, z: -4.5802176E-06}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19/CAT20
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.063446045, y: -0.078954, z: -2.0032218}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.063446045, y: -0.078954, z: -2.0032218}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT21
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.103682555, y: 2.2053719E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.103682555, y: 2.2053719E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.13703124, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.13703124, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.12117172, y: -8.7201596E-07, z: 3.7252902E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.12117172, y: -8.7201596E-07, z: 3.7252902E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_4
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.12117172, y: -8.7201596E-07, z: 3.7252902E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.12117172, y: -8.7201596E-07, z: 3.7252902E-11}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_3
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -5.6089215, y: 3.3974647E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -5.6089215, y: 3.3974647E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -5.608925, y: 3.3974647E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -5.608925, y: 3.3974647E-08, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18153854, y: 0.014049825, z: 0.09747891}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18153854, y: 0.014049825, z: 0.09747891}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT28
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18153854, y: 0.014049825, z: -0.097478814}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18153854, y: 0.014049825, z: -0.097478814}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT29
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18196037, y: 0.014049835, z: 0.09747878}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18196037, y: 0.014049835, z: 0.09747878}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT30
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18196037, y: 0.014049845, z: -0.09747892}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18196037, y: 0.014049845, z: -0.09747892}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT31
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18704642, y: 0.014049835, z: 0.097478844}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18704642, y: 0.014049835, z: 0.097478844}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT32
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.18704642, y: 0.014049835, z: -0.09747885}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.18704642, y: 0.014049835, z: -0.09747885}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT33
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: -0.13347135}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: -0.13347135}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.8207475, y: 0, z: -7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.8207475, y: 0, z: -7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.32479134, y: -4.7683715E-09, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.32479134, y: -4.7683715E-09, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.35203537, y: 0, z: 7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.35203537, y: 0, z: 7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37/CAT38
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0.13347135}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0.13347135}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.8207476, y: 0, z: 7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.8207476, y: 0, z: 7.6293944E-08}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.32479137, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.32479137, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.35203528, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.35203528, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42/CAT43
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.46450996, y: 0, z: 0}
+        inSlope: {x: -3.8065373E-15, y: -0, z: 0.0654025}
+        outSlope: {x: -8.88192E-15, y: -0, z: 0.065421574}
+        tangentMode: 0
+      - time: 0.033332825
+        value: {x: -0.46450996, y: 0, z: 0.0043601957}
+        inSlope: {x: -3.8065373E-15, y: -0, z: 0.25158533}
+        outSlope: {x: -8.8814115E-15, y: -0, z: 0.25148642}
+        tangentMode: 0
+      - time: 0.56666756
+        value: {x: -0.46450996, y: 0, z: 0.48465258}
+        inSlope: {x: -3.806319E-15, y: -0, z: 0.2514712}
+        outSlope: {x: -8.88192E-15, y: -7.75822E-06, z: 0.25159422}
+        tangentMode: 0
+      - time: 0.6000004
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: 0.08308748, z: 0.06542326}
+        outSlope: {x: -8.88192E-15, y: 0.08311658, z: 0.065401256}
+        tangentMode: 0
+      - time: 0.6333332
+        value: {x: -0.46450996, y: 0.005539314, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: 0.29740524, z: -5.4477014E-06}
+        outSlope: {x: -8.88192E-15, y: 0.2974337, z: -0}
+        tangentMode: 0
+      - time: 0.83333397
+        value: {x: -0.46450996, y: 0.099999994, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: -2.4284032E-05, z: -0}
+        outSlope: {x: -8.88192E-15, y: -2.5783243E-05, z: -0}
+        tangentMode: 0
+      - time: 1.0333328
+        value: {x: -0.46450996, y: 0.0055393158, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.2974637, z: -0}
+        outSlope: {x: -8.8814115E-15, y: -0.29733843, z: -0}
+        tangentMode: 0
+      - time: 1.0666676
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: 2.5243735E-05, z: -0}
+        outSlope: {x: -8.88192E-15, y: 2.7312391E-05, z: -0}
+        tangentMode: 0
+      - time: 1.2000008
+        value: {x: -0.46450996, y: 0.060641434, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: 0.6121051, z: -0}
+        outSlope: {x: -8.88192E-15, y: 0.6124063, z: -0}
+        tangentMode: 0
+      - time: 1.333334
+        value: {x: -0.46450996, y: 0.09446069, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: -0.29733217, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.2974684, z: -0}
+        tangentMode: 0
+      - time: 1.5
+        value: {x: -0.46450996, y: 0.0055393158, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.2974397, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.29740137, z: -0}
+        tangentMode: 0
+      - time: 1.5333328
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -2.618723E-05, z: -0}
+        outSlope: {x: -8.8814115E-15, y: -2.412795E-05, z: -0}
+        tangentMode: 0
+      - time: 1.666666
+        value: {x: -0.46450996, y: 0.060641434, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: 0.6124018, z: -0}
+        outSlope: {x: -8.8814115E-15, y: 0.6121255, z: -0}
+        tangentMode: 0
+      - time: 1.7999992
+        value: {x: -0.46450996, y: 0.09446069, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.29743534, z: -0}
+        outSlope: {x: -8.8814115E-15, y: -0.29729098, z: -0}
+        tangentMode: 0
+      - time: 1.9666672
+        value: {x: -0.46450996, y: 0.0055393158, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: -0.29730108, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.29742458, z: -0}
+        tangentMode: 0
+      - time: 2
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -2.4589322E-05, z: -0}
+        outSlope: {x: -8.88192E-15, y: 2.4526365E-05, z: -0}
+        tangentMode: 0
+      - time: 2.1333332
+        value: {x: -0.46450996, y: 0.060641434, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: 0.6123548, z: -0}
+        outSlope: {x: -8.88192E-15, y: 0.6123251, z: -0}
+        tangentMode: 0
+      - time: 2.2666664
+        value: {x: -0.46450996, y: 0.09446069, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.2974139, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.29742718, z: -0}
+        tangentMode: 0
+      - time: 2.4333324
+        value: {x: -0.46450996, y: 0.0055393158, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.29748145, z: -0}
+        outSlope: {x: -8.8814115E-15, y: -0.297321, z: -0}
+        tangentMode: 0
+      - time: 2.4666672
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.806319E-15, y: 2.4074308E-05, z: -0}
+        outSlope: {x: -8.88192E-15, y: 2.609234E-05, z: -0}
+        tangentMode: 0
+      - time: 2.6000004
+        value: {x: -0.46450996, y: 0.060641434, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: 0.612309, z: -0}
+        outSlope: {x: -8.88192E-15, y: 0.6123713, z: -0}
+        tangentMode: 0
+      - time: 2.7333336
+        value: {x: -0.46450996, y: 0.09446071, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.2973878, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.29744902, z: -0}
+        tangentMode: 0
+      - time: 2.8999996
+        value: {x: -0.46450996, y: 0.005539477, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.29746342, z: -0}
+        outSlope: {x: -8.88192E-15, y: -0.29739136, z: -2.7291267E-06}
+        tangentMode: 0
+      - time: 2.9333324
+        value: {x: -0.46450996, y: 0, z: 0.48901275}
+        inSlope: {x: -3.8065373E-15, y: -0.08312283, z: -0.14433128}
+        outSlope: {x: -8.8814115E-15, y: -0.08308854, z: -0.14428669}
+        tangentMode: 0
+      - time: 2.9666672
+        value: {x: -0.46450996, y: 0, z: 0.47939098}
+        inSlope: {x: -3.806319E-15, y: -1.5111556E-06, z: -0.5432982}
+        outSlope: {x: -8.88192E-15, y: -0, z: -0.5435066}
+        tangentMode: 0
+      - time: 3.2999992
+        value: {x: -0.46450996, y: 0, z: 0.0096218}
+        inSlope: {x: -3.8065373E-15, y: -0, z: -0.54352987}
+        outSlope: {x: -8.8814115E-15, y: -0, z: -0.5432686}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.46450996, y: 0, z: 0}
+        inSlope: {x: -3.806319E-15, y: -0, z: -0.14428087}
+        outSlope: {x: -8.88192E-15, y: -0, z: -0.14433086}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT02
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -2.409071E-07}
+        inSlope: {x: 5.709806E-15, y: 1.370385E-27, z: -0.026068194}
+        outSlope: {x: 1.332288E-14, y: -6.4912973E-28, z: -0.026075803}
+        tangentMode: 0
+      - time: 0.033332825
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -0.0017381322}
+        inSlope: {x: 5.709806E-15, y: 1.370385E-27, z: -0.10027717}
+        outSlope: {x: 1.3322117E-14, y: -6.4909256E-28, z: -0.10023775}
+        tangentMode: 0
+      - time: 0.6000004
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -0.19491144}
+        inSlope: {x: 5.709806E-15, y: 1.370385E-27, z: -0.026076982}
+        outSlope: {x: 1.332288E-14, y: -6.4912973E-28, z: -0.026069084}
+        tangentMode: 0
+      - time: 2.1000004
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -0.19491144}
+        inSlope: {x: 5.709806E-15, y: 1.370385E-27, z: -5.392594E-15}
+        outSlope: {x: 1.332288E-14, y: -6.4912973E-28, z: -4.1237486E-15}
+        tangentMode: 0
+      - time: 2.7000008
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -0.19491144}
+        inSlope: {x: 5.709479E-15, y: 1.3703066E-27, z: 0.023444418}
+        outSlope: {x: 1.332288E-14, y: -6.4912973E-28, z: 0.023451967}
+        tangentMode: 0
+      - time: 3.2999992
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -0.0015631699}
+        inSlope: {x: 5.709806E-15, y: 1.370385E-27, z: 0.09039672}
+        outSlope: {x: 1.3322117E-14, y: -6.4909256E-28, z: 0.09035359}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.46451247, y: -6.3005536E-14, z: -2.409071E-07}
+        inSlope: {x: 5.709479E-15, y: 1.3703066E-27, z: 0.023436498}
+        outSlope: {x: 1.332288E-14, y: -6.4912973E-28, z: 0.023444563}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT03
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: -51.573208, y: 11.142873, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -51.573208, y: 11.142873, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: mesh_nuvem
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: sombra
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 2.5343046, z: 2.5343046}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 2.5343046, z: 2.5343046}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT01
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 6.6209073, y: 6.6209073, z: 6.6209073}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 6.6209073, y: 6.6209073, z: 6.6209073}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: toonix
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.9999999, y: 0.9999999, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.9999999, y: 0.9999999, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1.0000001, z: 1.0000002}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1.0000001, z: 1.0000002}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.9999998, y: 0.9999998, z: 0.9999999}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.9999998, y: 0.9999998, z: 0.9999999}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.9999999, y: 1, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.9999999, y: 1, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999994, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999994, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000001, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000001, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT09/CAT10/CAT11/CAT12/CAT13/CAT14
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000002, y: 1.0000001, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000002, y: 1.0000001, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999994, y: 0.99999976, z: 0.99999976}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999994, y: 0.99999976, z: 0.99999976}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999994, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999994, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT15/CAT16/CAT17/CAT18/CAT19/CAT20
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT21
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_4
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_3
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT_BODY_ROTATION/CAT22/CAT_HEAD_CTRL/CAT_HEAD_2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT28
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT07/CAT29
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT30
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT06/CAT31
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1.0000001, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1.0000001, z: 1.0000004}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT32
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT05/CAT33
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999994, y: 1, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999994, y: 1, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999976, y: 0.99999994, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999976, y: 0.99999994, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT34/CAT35/CAT36/CAT37/CAT38
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 0.99999994, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 0.99999994, z: 0.99999994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1.0000001, y: 0.99999994, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1.0000001, y: 0.99999994, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1.0000001, z: 1.0000001}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CCAT_PELVIS/CAT39/CAT40/CAT41/CAT42/CAT43
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT02
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CAT03
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: -0.03937484, y: -0.03937484, z: -0.01}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: -0.03937484, y: -0.03937484, z: -0.01}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: buraco
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 2.118062, y: 2.118062, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 2.118062, y: 2.118062, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: mesh_nuvem
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 1.9073486E-06
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 3.333334
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: sombra
+  m_FloatCurves: []
+  m_SampleRate: 30
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: -5.257351, y: 35.217503, z: 4.733448}
+    m_Extent: {x: 50.022465, y: 35.231365, z: 7.7379446}
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_Events: []

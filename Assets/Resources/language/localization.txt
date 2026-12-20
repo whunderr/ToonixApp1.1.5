@@ -1,0 +1,1277 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+
+<localization>
+
+	<default>en</default>
+	
+	<texture>		
+		<id>0</id>
+		<location>btn_back</location>
+	</texture>
+	
+	<texture>		
+		<id>1</id>
+		<location>title_about</location>
+	</texture>	
+	
+	<texture>		
+		<id>2</id>
+		<location>btn_create</location>
+	</texture>	
+	
+	<texture>		
+		<id>3</id>
+		<location>btn_play</location>
+	</texture>	
+	
+	<texture>		
+		<id>4</id>
+		<location>keep_playing</location>
+	</texture>
+	
+	<texture>		
+		<id>5</id>
+		<location>btn_skipTutorial</location>
+	</texture>
+	
+	<texture>		
+		<id>6</id>
+		<location>btn_dontShowAgain</location>
+	</texture>
+    
+    
+    <text>
+		<id>0</id>
+		<font>ShagExpert-Lounge</font>
+		<color>000000</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Ativar 
+tutoriais</string>
+		<string lang="es">Activar 
+tutoriales</string>
+		<string lang="en">Turn on 
+tutorials</string>
+		<string lang="fr">Démarrer 
+les initiations</string>
+		<string lang="it">Accendi 
+i tutorial</string>
+		<string lang="ru" font="Rus">Включить
+пособие</string>
+		<string lang="ar" font="arial">
+تشغيل البرامج
+التعليمية</string>
+		<string lang="tr" font="mail">Öğreticileri 
+aç</string>
+		<string lang="de"></string>
+	</text>    
+    
+    <text>
+		<id>1</id>
+		<font>ShagExpert-Lounge</font>
+		<color>000000</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Desativar
+tutoriais</string>
+		<string lang="es">Desactivar 
+tutoriales</string>
+		<string lang="en">Turn off 
+tutorials</string>
+		<string lang="fr">Quitter
+les initiations</string>
+		<string lang="it">Spegni 
+i tutorial</string>
+		<string lang="ru" font="Rus">Отключить
+пособие</string>
+		<string lang="ar" font="arial">
+إيقاف تشغيل البرامج
+التعليمية</string>
+		<string lang="tr" font="mail">Öğreticileri 
+kapat</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>2</id>
+		<font>ShagExpert-Lounge</font>
+		<color>000000</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt"></string>
+		<string lang="es"></string>
+		<string lang="en"></string>
+		<string lang="fr"></string>
+		<string lang="it"></string>
+		<string lang="ru" font="Rus"></string>
+		<string lang="ar" font="arial"></string>
+		<string lang="tr" font="mail"></string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>3</id>
+		<font>ShagExpert-Lounge</font>
+		<color>000000</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Toonix V 1.0 
+
+TM & 2011 Cartoon Network.
+Uma empresa Time Warner.
+Todos os direitos reservados. </string>
+		<string lang="es">Toonix V 1.0 
+
+TM & 2011 Cartoon Network.
+Una compañia Time Warner.
+Derechos reservados. </string>
+		<string lang="en">Toonix V 1.0
+
+TM & 2011 Cartoon Network.
+A Time Warner Company 
+All rights reserved. </string>
+		<string lang="fr">Toonix V 1.0
+TM & 2011 Cartoon Network.
+Une société du groupe Time Warner. 
+Tous droits réservés. </string>
+		<string lang="it">Toonix V 1.0
+TM e Cartoon Network 2011.
+Compagnia Time Warner 
+Tutti i diritti riservati. </string>
+		<string lang="ru" font="Rus">Toonix V 1.0
+TM & 2011 Cartoon Network.
+A Time Warner Company 
+Все права сохранены.  </string>
+		<string lang="ar" font="arial">Toonix V 1.0
+TM & 2011 Cartoon Network.
+A Time Warner Company 
+جميع الحقوق محفوظة. </string>
+		<string lang="tr" font="mail">Toonix V 1.0
+TM & 2011 Cartoon Network.
+Bir Time Warner Şirketi 
+Tüm hakları saklıdır. </string>
+		<string lang="de"></string>
+	</text>
+	
+    <text>
+		<id>4</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Créditos</string>
+		<string lang="es">Créditos</string>
+		<string lang="en">Credits</string>
+		<string lang="fr">Remerciements</string>
+		<string lang="it">Credits</string>
+		<string lang="ru" font="Rus">Сведения об авторах</string>
+		<string lang="ar" font="arial">مقدمة</string>
+		<string lang="tr" font="mail">Emeği geçenler</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>5</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Cartoon Network Latinoamérica</string>
+		<string lang="es">Cartoon Network América Latina</string>
+		<string lang="en">Cartoon Network Latinoamérica</string>
+		<string lang="fr">Cartoon Network Latinoamérica</string>
+		<string lang="it">Cartoon Network Latinoamérica</string>
+		<string lang="ru" font="Rus">Cartoon Network Latinoamérica</string>
+		<string lang="ar" font="arial">Cartoon Network Latinoamérica</string>
+		<string lang="tr" font="mail">Cartoon Network Latinoamérica</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>6</id>
+		<font>ShagExpert-Lounge</font>
+		<color>000000</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Diretor Geral</string>
+		<string lang="es">Director General</string>
+		<string lang="en">General Director</string>
+		<string lang="fr">Directeur général</string>
+		<string lang="it">Direttore generale</string>
+		<string lang="ru" font="Rus">Генеральный директор</string>
+		<string lang="ar" font="arial">المدير العام</string>
+		<string lang="tr" font="mail">Genel Direktör</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>7</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Diretora de arte</string>
+		<string lang="es">Directora de arte</string>
+		<string lang="en">Art Director</string>
+		<string lang="fr">Directeur artistique</string>
+		<string lang="it">Direttore artistico</string>
+		<string lang="ru" font="Rus">Художественный руководитель</string>
+		<string lang="ar" font="arial">المدير الفني</string>
+		<string lang="tr" font="mail">Sanat Direktörü</string>
+		<string lang="de"></string>
+	</text>
+	
+    <text>
+		<id>8</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Líder de programação</string>
+		<string lang="es">Líder de programación</string>
+		<string lang="en">Program leader</string>
+		<string lang="fr">Directeur de la série</string>
+		<string lang="it">Responsabile del programma</string>
+		<string lang="ru" font="Rus">Руководитель программы</string>
+		<string lang="ar" font="arial">مدير البرنامج</string>
+		<string lang="tr" font="mail">Program lideri</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>9</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Desenvolvedores</string>
+		<string lang="es">Programadores</string>
+		<string lang="en">Developers</string>
+		<string lang="fr">Développeurs</string>
+		<string lang="it">Sviluppatori</string>
+		<string lang="ru" font="Rus">Разработчики</string>
+		<string lang="ar" font="arial">المطورين</string>
+		<string lang="tr" font="mail">Geliştiriciler</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>10</id>
+		<font>ShagExpert-Lounge</font>
+		<color>fde500</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Equipe 3D</string>
+		<string lang="es">Equipo 3D</string>
+		<string lang="en">3D Team</string>
+		<string lang="fr">Equipe 3D</string>
+		<string lang="it">Team 3D</string>
+		<string lang="ru" font="Rus">Группа 3D</string>
+		<string lang="ar" font="arial">فريق الأعمال ثلاثية الأبعاد</string>
+		<string lang="tr" font="mail">3B Ekibi</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>11</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Toque na tela
+para mudar
+O FUNDO</string>
+		<string lang="es">toca la pantalla
+para cambiar el
+FONDO</string>
+		<string lang="en">touch the screen
+to change the
+BACKGROUND</string>
+		<string lang="fr">Touche l'écran 
+pour changer de
+décor</string>
+		<string lang="it">Tocca lo schermo
+per cambiare lo 
+sfondo</string>
+		<string lang="ru" font="Rus">Коснуться экрана, 
+чтобы изменить 
+фон </string>
+		<string lang="ar" font="arial">المس 
+الشاشة لتغيير 
+الخلفية</string>
+		<string lang="tr" font="mail">Arka planı
+değiştirmek için 
+ekrana dokun 
+</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>12</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Mude
+A COR </string>
+		<string lang="es">Cambia el
+COLOR </string>
+		<string lang="en">Change the
+COLOR </string>
+		<string lang="fr">Change la 
+couleur </string>
+		<string lang="it">Cambia il 
+colore </string>
+		<string lang="ru" font="Rus">Изменить
+цвет </string>
+		<string lang="ar" font="arial">
+تغيير
+اللون</string>
+		<string lang="tr" font="mail">Rengi
+değiştir </string>
+		<string lang="de"></string>
+	</text>    
+    
+    <text>
+		<id>13</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">MUDE AS
+PARTES
+Tocando nelas</string>
+		<string lang="es">CAMBIA
+LAS PARTES
+tocándolas</string>
+		<string lang="en">CHANGE HIS FEATURES
+by tapping them</string>
+		<string lang="fr">Change cette 
+caractéristique en 
+tapotant dessus </string>
+		<string lang="it">Cambiagli le 
+caratteristiche
+toccandole</string>
+		<string lang="ru" font="Rus">Чтобы изменить      
+какую-либо черту 
+персонажа, коснись ее</string>
+		<string lang="ar" font="arial">تغيير ميزاته بالضغط 
+عليها</string>
+		<string lang="tr" font="mail">Üzerine dokunarak 
+özelliklerini değiştir </string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>14</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">AMPLIE
+para ver melhor</string>
+		<string lang="es">ACÉRCATE
+para verlo mejor</string>
+		<string lang="en">ZOOM
+for a closer look</string>
+		<string lang="fr">Zoomer
+pour voir de 
+plus près</string>
+		<string lang="it">Zuma
+per guardare 
+più da vicino</string>
+		<string lang="ru" font="Rus">Увеличить
+изображение</string>
+		<string lang="ar" font="arial">قم بالتصغير
+للحصول على
+منظر أقرب</string>
+		<string lang="tr" font="mail">Daha yakından
+bakmak için 
+zoom yap</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>15</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Agite o celular
+para obter um
+toonix aleatório</string>
+		<string lang="es">Sacúdelo para
+obtener un
+Toonix aleatorio</string>
+		<string lang="en">SHAKE
+to randomize</string>
+		<string lang="fr">Secoue-le
+pour un résultat 
+aléatoire</string>
+		<string lang="it">Scuoti 
+per randomizzare</string>
+		<string lang="ru" font="Rus">Встряхнуть
+для случайного 
+выбора</string>
+		<string lang="ar" font="arial">
+هز للتشغيل
+ العشوائي</string>
+		<string lang="tr" font="mail">Rastgele
+seçim için salla</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>16</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Tire uma foto e
+COMPARTILHE</string>
+		<string lang="es">Saca una foto y
+COMPÁRTELA</string>
+		<string lang="en">SHARE
+with your friends</string>
+		<string lang="fr">Partager 
+avec tes amis</string>
+		<string lang="it">Condividi
+con gli amici</string>
+		<string lang="ru" font="Rus">Поделиться
+с друзьями</string>
+		<string lang="ar" font="arial">
+شارك مع
+أصدقائك</string>
+		<string lang="tr" font="mail">Arkadaşlarınla
+paylaş</string>
+		<string lang="de"></string>
+	</text>
+    
+    
+    <text>
+		<id>17</id>
+		<string lang="pt">O dispositivo não está conectado a nenhuma rede. Conecte-se a uma rede para usar esta opção.</string>
+		<string lang="es">El dispositivo no está conectado a ninguna red. Conéctese a una red para utilizar esta opción.</string>
+		<string lang="en">The device is not connected to any network. Connect to a network to use this option.</string>
+		<string lang="fr">Cet appareil n'est connecté à aucun réseau. Connecte-toi à un réseau pour utiliser cette option.</string>
+		<string lang="it">Il dispositivo non è collegato ad alcuna rete. Per utilizzare questa opzione è necessario collegarsi a una rete.</string>
+		<string lang="ru">Устройство не подключено к сети. Чтобы использовать эту функцию, нужно подключиться к сети.</string>
+		<string lang="ar" in="0">الجهاز غير متصل بأية شبكة. أوصل جهازك بالشبكة لتستخدم هذا الخيار.</string>
+		<string lang="tr">Cihaz herhangi bir ağa bağlı değil. Bu seçeneği kullanmak için bir ağa bağlanın.</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>18</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Meu Toonix!</string>
+		<string lang="es">¡Mi Toonix!</string>
+		<string lang="en">My Toonix!</string>
+		<string lang="fr">Mon toonix!</string>
+		<string lang="it">Il mio toonix!</string>
+		<string lang="ru">Мой toonix!</string>
+		<string lang="ar" in="0">تونكس الخاص بي!</string>
+		<string lang="tr">Benim toonix'im!</string>
+		<string lang="de"></string>
+	</text>
+    
+    
+    <text>
+		<id>19</id>
+		<string lang="pt">Ei! Dê uma olhada no meu Toonix, você também pode fazer o seu, é so baixar o aplicativo da App Store e se divertir com esses personagens incríveis! Visite http://www.cartoonnetworkeurope.com/</string>
+		<string lang="es">¡Hey! Mira el Toonix que hice, tú también puedes hacer el tuyo, descarga el app en App Store y diviértete con estos increíbles personajes! Visita http://www.cartoonnetworkeurope.com/</string>
+		<string lang="en">Hey! Look at my Toonix! You can also make your own, download the app from the App Store and have a lot of fun with these amazing characters! Visit http://www.cartoonnetworkeurope.com/</string>
+		<string lang="fr">Hé ! Regarde mon Toonix ! Tu peux aussi créer ton propre Toonix ; télécharge l'appli sur l'App Store et amuse-toi avec ces incroyables personnages ! Visite http://www.cartoonnetworkeurope.com/</string>
+		<string lang="it">Ehi! Guarda il mio toonix! Puoi anche creartene uno tutto tuo, scaricare l’app dall’App Store e divertirti un sacco con questi simpatici personaggi! Visita http://www.cartoonnetworkeurope.com/</string>
+		<string lang="ru">Эй! Взгляните на моего Toonix! Вы тоже можете сделать своего персонажа: загрузите приложение из магазина App Store и играйте с классными персонажами!  Посетить сайт http://www.cartoonnetworkeurope.com/</string>
+		<string lang="ar" in="0">مرحبًا! انظر إلى تونكس الخاص بي! يمكنك إنشاء واحدًا خاص بك أو تنزيل التطبيق من App Store والحصول على الكثير من المرح مع هذه الشخصيات المذهلة! قم بزيارة http://www.cartoonnetworkeurope.com/</string>
+		<string lang="tr">Hey! Toonix'ime baksana! Senin de kendi Toonix'lerin olabilir. App Store'dan uygulamayı indir ve bu harika karakterlerle eğlen! http://www.cartoonnetworkeurope.com/ sitesine git</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>20</id>
+		<string lang="pt">Não há nenhuma conta de e-mail cadastrada neste dispositivo, para usar esta opção registre uma.</string>
+		<string lang="es">No existe ninguna cuenta de e-mail registrada en este dispositivo, para utilizar esta opción registre una.</string>
+		<string lang="en">There is no e-mail account registered on this device, to use this option register an account.</string>
+		<string lang="fr">Il n'y a aucun compte e-mail enregistré sur cet appareil. Pour utiliser cette option, inscris-toi.</string>
+		<string lang="it">Non risulta alcun indirizzo email registrato per questo dispositivo. Per utilizzare questa opzione è necessario registrare un account.</string>
+		<string lang="ru">Для этого устройства не зарегистрирована учетная запись электронной почты. Чтобы использовать эту функцию, нужно зарегистрировать учетную запись.</string>
+		<string lang="ar" in="0">لا يوجد حساب بريد إلكتروني مسجل على هذا الجهاز، لاستخدام هذا الخيار يرجى فتح حساب جديد.</string>
+		<string lang="tr">Bu cihaza atanmış bir e-posta hesabı yok, bu seçeneği kullanmak için bir hesap kaydedin.</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>21</id>
+		<string lang="pt">Imagem não pode ser salva</string>
+		<string lang="es">¡La imagen no puede ser guardada!</string>
+		<string lang="en">The image can not be saved!</string>
+		<string lang="fr">Impossible d'enregistrer cette image !</string>
+		<string lang="it">Impossibile salvare l'immagine!</string>
+		<string lang="ru">Сохранить изображение невозможно!</string>
+		<string lang="ar">لا يمكن حفظ الصورة!</string>
+		<string lang="tr">Resim kaydedilemedi!</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>22</id>
+		<string lang="pt">Imagem salva como: </string>
+		<string lang="es">Imagen guardada como: </string>
+		<string lang="en">Image saved as: </string>
+		<string lang="fr">Image enregistrée sous : </string>
+		<string lang="it">Immagine salvata come: </string>
+		<string lang="ru">Изображение сохранено как: </string>
+		<string lang="ar">تم حفظ الصورة على النحو التالي: </string>
+		<string lang="tr">Resim farklı kaydedildi: </string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>23</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">TOQUE O TOONIX
+para brincar com ele </string>
+		<string lang="es">TOCA el TOONIX
+y juega con él</string>
+		<string lang="en">TAP the TOONIX
+to play with him</string>
+		<string lang="fr">Tapote sur le Toonix 
+pour jouer avec lui</string>
+		<string lang="it">Tocca il Toonix 
+per giocare</string>
+		<string lang="ru" font="Rus">Коснись Toonix,
+чтобы играть с ним</string>
+		<string lang="ar" font="arial">
+اضغط على
+تونكس للعب معه</string>
+		<string lang="tr" font="mail">Oynamak için
+Toonix'e dokun</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>24</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>right</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Cutuque o
+olho dele</string>
+		<string lang="es">Pícale
+un ojo</string>
+		<string lang="en">TAP his
+eyes</string>
+		<string lang="fr">Tapote ses 
+yeux</string>
+		<string lang="it">Toccagli gli 
+occhi</string>
+		<string lang="ru" font="Rus">Коснись
+его глаз </string>
+		<string lang="ar" font="arial">
+اضغط
+على عينيه</string>
+		<string lang="tr" font="mail">Gözlerine
+dokun</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>25</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">ARRASTE
+seu dedo na barriga
+do TOONIX</string>
+		<string lang="es">DESLIZA
+el dedo sobre
+su cuerpo</string>
+		<string lang="en">SLIDE
+your finger over
+his stomach</string>
+		<string lang="fr">Fais glisser ton
+doigt sur son ventre </string>
+		<string lang="it">Fai scivolare il
+dito sul suo stomaco  </string>
+		<string lang="ru" font="Rus">Проведи
+пальцем по
+его животу  </string>
+		<string lang="ar" font="arial">قم بتمرير
+إصبعك حول
+بطنه</string>
+		<string lang="tr" font="mail">Parmağını göbeğinin
+üzerinde kaydır</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>26</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">ARRASTE
+para cima</string>
+		<string lang="es">DESLIZA
+hacia arriba</string>
+		<string lang="en">SLIDE
+your finger up</string>
+		<string lang="fr">Fais glisser ton
+doigt vers le haut </string>
+		<string lang="it">Fai scivolare 
+il dito verso l’alto</string>
+		<string lang="ru" font="Rus">Проведи
+пальцем вверх
+по экрану </string>
+		<string lang="ar" font="arial">
+قم بتمرير
+إصبعك لأعلى</string>
+		<string lang="tr" font="mail">Parmağını yukarı 
+kaydır</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>27</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Agite o dispositivo
+para mudar
+o cenário</string>
+		<string lang="es">SACÚDELO
+para cambiar el
+escenario</string>
+		<string lang="en">Shake
+to change
+the stage </string>
+		<string lang="fr">Secoue 
+pour changer 
+de scène </string>
+		<string lang="it">Scuotilo 
+per cambiare 
+fase </string>
+		<string lang="ru" font="Rus">Встряхни, 
+чтобы сменить 
+обстановку </string>
+		<string lang="ar" font="arial">هز 
+لتغيير 
+المرحلة </string>
+		<string lang="tr" font="mail">Sahne 
+değiştirmek için 
+salla </string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>28</id>
+		<font>ShagExpert-Lounge</font>
+		<color>b4b4b4</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">PEGUE O PÉ
+E ARRASTE</string>
+		<string lang="es">SOSTÉN
+Y ARRASTRA
+su pie para tirarlo</string>
+		<string lang="en">TOUCH and
+DRAG his foot</string>
+		<string lang="fr">Touche et 
+entraîne ses pieds</string>
+		<string lang="it">Tocca e 
+trascina il suo piede</string>
+		<string lang="ru" font="Rus">Коснись его
+ноги и потяни</string>
+		<string lang="ar" font="arial">
+المس قدمه
+مع سحبها </string>
+		<string lang="tr" font="mail">Ayağına
+dokunup sürükle</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>29</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt"></string>
+		<string lang="es"></string>
+		<string lang="en"></string>
+		<string lang="fr"></string>
+		<string lang="it"></string>
+		<string lang="ru" font="Rus"></string>
+		<string lang="ar" font="arial"></string>
+		<string lang="tr" font="mail"></string>
+		<string lang="de"></string>
+	</text>
+    
+    //Between 30 and 53 the font proprierties ar the same as 29
+    
+    <text>
+		<id>30</id>
+		<string lang="pt">Cair para frente desbloqueada!!</string>
+		<string lang="es">Caer hacia adelante desbloqueada!!</string>
+		<string lang="en">Falling forward unlocked!!</string>
+		<string lang="fr">Tomber en avant - déverrouillé !</string>
+		<string lang="it">Caduta in avanti sbloccata!!</string>
+		<string lang="ru">Разблокировано падение вперед!</string>
+		<string lang="ar">تم فتح قفل السقوط للأمام!!</string>
+		<string lang="tr">"Ön düğme" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>      
+    <text>
+		<id>31</id>
+		<string lang="pt">Cair para trás</string>
+		<string lang="es">Caer hacia atrás</string>
+		<string lang="en">Falling Backwards</string>
+		<string lang="fr">Tomber en arrière</string>
+		<string lang="it">Caduta all’indietro</string>
+		<string lang="ru">Падение назад!</string>
+		<string lang="ar">تم فتح قفل السقوط للخلف!!</string>
+		<string lang="tr">Geriye düşme</string>
+		<string lang="de"></string>
+	</text>    
+    <text>
+		<id>32</id>
+		<string lang="pt">Cair desbloqueada!!</string>
+		<string lang="es">Caer desbloqueada!!</string>
+		<string lang="en">Fall unlocked!!</string>
+		<string lang="fr">Tomber - déverrouillé !</string>
+		<string lang="it">Caduta sbloccata!!</string>
+		<string lang="ru">Разблокировано падение!</string>
+		<string lang="ar">تم فتح قفل السقوط!!</string>
+		<string lang="tr">"Düşme" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>33</id>
+		<string lang="pt">Pular desbloqueada!!</string>
+		<string lang="es">Saltar desbloqueada!!</string>
+		<string lang="en">Jump unlocked!!</string>
+		<string lang="fr">Sauter - déverrouillé !</string>
+		<string lang="it">Salta sbloccato!!</string>
+		<string lang="ru">Разблокирован прыжок!</string>
+		<string lang="ar">تم فتح قفل القفز!!</string>
+		<string lang="tr">"Zıpla" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>34</id>
+		<string lang="pt">Cócegas desbloqueada!!</string>
+		<string lang="es">Cosquillas desbloqueada!!</string>
+		<string lang="en">Tickling unlocked!!</string>
+		<string lang="fr">Chatouiller - déverrouillé !</string>
+		<string lang="it">Solletico sbloccato!!</string>
+		<string lang="ru">Разблокировано щекотание!</string>
+		<string lang="ar">تم فتح قفل المداعبة!!</string>
+		<string lang="tr">"Gıdıklama" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>35</id>
+		<string lang="pt">Toque na cabeça desbloqueada!!</string>
+		<string lang="es">Golpe en la cabeza desbloqueada!!</string>
+		<string lang="en">Head touch unlocked!!</string>
+		<string lang="fr">Toucher la tête - déverrouillé !</string>
+		<string lang="it">Tocca testa sbloccato!!</string>
+		<string lang="ru">Разблокировано «дотронуться до головы»!</string>
+		<string lang="ar">تم فتح قفل لمس الرأس!!</string>
+		<string lang="tr">"Başa dokunma" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>36</id>
+		<string lang="pt">Correr desbloqueada!!</string>
+		<string lang="es">Correr desbloqueada!!</string>
+		<string lang="en">Running unlocked!!</string>
+		<string lang="fr">Courir - déverrouillé !</string>
+		<string lang="it">Correre sbloccato!!</string>
+		<string lang="ru">Разблокирован бег!</string>
+		<string lang="ar">تم فتح قفل الجري!!</string>
+		<string lang="tr">"Koşma" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>37</id>
+		<string lang="pt">Cutucar o olho desbloqueada!!</string>
+		<string lang="es">Picar un ojo desbloqueada!!</string>
+		<string lang="en">Touch an eye unlocked!!</string>
+		<string lang="fr">Toucher un œil - déverrouillé !</string>
+		<string lang="it">Tocca un occhio sbloccato!!</string>
+		<string lang="ru">Разблокировано «дотронуться до глаза»! </string>
+		<string lang="ar">تم فتح قفل لمس عين!!</string>
+		<string lang="tr">"Bir göze dokun" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>38</id>
+		<string lang="pt">Girar desbloqueada!!</string>
+		<string lang="es">Girar desbloqueada!!</string>
+		<string lang="en">Spin unlocked!!</string>
+		<string lang="fr">Rebondir - déverrouillé !</string>
+		<string lang="it">Balza sbloccato!!</string>
+		<string lang="ru">Разблокировано подпрыгивание!</string>
+		<string lang="ar">تم فتح الحركات!!</string>
+		<string lang="tr">"Yaylan" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>39</id>
+		<string lang="pt">Rasteira desbloqueada!!</string>
+		<string lang="es">Barrida desbloqueada!!</string>
+		<string lang="en">Sweep unlocked!!</string>
+		<string lang="fr">Balayer - déverrouillé !</string>
+		<string lang="it">Spazzare sbloccato!!</string>
+		<string lang="ru">Разблокирован взмах!</string>
+		<string lang="ar">تم فتح قفل الكنس!!</string>
+		<string lang="tr">"Süpürme" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>40</id>
+		<string lang="pt">Tomar suco desbloqueada!!</string>
+		<string lang="es">Tomar jugo desbloqueada!!</string>
+		<string lang="en">Take juice unlocked!!</string>
+		<string lang="fr">Boire du jus - déverrouillé !</string>
+		<string lang="it">Prendi succo sbloccato!!</string>
+		<string lang="ru">Разблокировано «взять сок»!</string>
+		<string lang="ar">تم فتح قفل شرب العصير!!</string>
+		<string lang="tr">"Bir Şeyler İçelim" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>41</id>
+		<string lang="pt">Brincar com a flor desbloqueada!!</string>
+		<string lang="es">Jugar con la flor desbloqueada!!</string>
+		<string lang="en">Play with the flower unlocked!!</string>
+		<string lang="fr">Jouer avec la fleur - déverrouillé !</string>
+		<string lang="it">Gioca col fiore sbloccato!!</string>
+		<string lang="ru">Разблокирована игра с цветком!</string>
+		<string lang="ar">تم فتح قفل اللعب مع الورد!!</string>
+		<string lang="tr">"Çiçekle Oyna" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>42</id>
+		<string lang="pt">Espirro desbloqueada!!</string>
+		<string lang="es">Estornudo desbloqueada!!</string>
+		<string lang="en">Sneeze unlocked!!</string>
+		<string lang="fr">Eternuer - déverrouillé !</string>
+		<string lang="it">Starnuto sbloccato!!</string>
+		<string lang="ru">Разблокировано чихание!</string>
+		<string lang="ar">تم فتح قفل العطس!!</string>
+		<string lang="tr">"Hapşırık" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>43</id>
+		<string lang="pt">Andar desbloqueada!!</string>
+		<string lang="es">Pasear desbloqueada!!</string>
+		<string lang="en">Walking unlocked!!</string>
+		<string lang="fr">Marcher - déverrouillé !</string>
+		<string lang="it">Camminare sbloccato!!</string>
+		<string lang="ru">Разблокирована ходьба!</string>
+		<string lang="ar">تم فتح قفل السير!!</string>
+		<string lang="tr">"Yürüme" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>44</id>
+		<string lang="pt">Dar un susto desbloqueada!!</string>
+		<string lang="es">Dar susto desbloqueada!!</string>
+		<string lang="en">Make you scare unlocked!!</string>
+		<string lang="fr">Fais-toi peur - déverrouillé !</string>
+		<string lang="it">Spaventarti sbloccato!!</string>
+		<string lang="ru">Разблокировано «напугать»! </string>
+		<string lang="ar">تم فتح قفل خوفك!!</string>
+		<string lang="tr">"Korkutucu" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>45</id>
+		<string lang="pt">Ficar impaciente desbloqueada!!</string>
+		<string lang="es">Impaciente Desbloqueada!!</string>
+		<string lang="en">Impatient unlocked!!</string>
+		<string lang="fr">Impatient - déverrouillé !</string>
+		<string lang="it">Impaziente sbloccato!!</string>
+		<string lang="ru">Разблокирован нетерпеливый вид!</string>
+		<string lang="ar">تم فتح قفل عدم الاحتمال!!</string>
+		<string lang="tr">"Sabırsız" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>46</id>
+		<string lang="pt">Chamar Ãtençao desbloqueada!!</string>
+		<string lang="es">Llamar la atención desbloqueda!!</string>
+		<string lang="en">Calling atention unlocked!!</string>
+		<string lang="fr">Appeler de l'aide - déverrouillé !</string>
+		<string lang="it">Richiamare l’attenzione sbloccato!!</string>
+		<string lang="ru">Разблокировано «привлечение внимания»!</string>
+		<string lang="ar">تم فتح قفل جذب الانتباه!!</string>
+		<string lang="tr">"Dikkat Dikkat" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>47</id>
+		<string lang="pt">Dançar desbloqueada!!</string>
+		<string lang="es">Bailar desbloqueada!!</string>
+		<string lang="en">Dancing unlocked!!</string>
+		<string lang="fr">Danser - déverrouillé !</string>
+		<string lang="it">Ballare sbloccato!!</string>
+		<string lang="ru">Разблокирован танец!</string>
+		<string lang="ar">تم فتح قفل الرقص!!</string>
+		<string lang="tr">"Dans" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>48</id>
+		<string lang="pt">Olhar para os lados desbloqueada!!</string>
+		<string lang="es">Mirar para los lados desbloqueada!!</string>
+		<string lang="en">Looking for the sides unlocked!!</string>
+		<string lang="fr">Rechercher les côtés - déverrouillé !</string>
+		<string lang="it">Cercare i lati sbloccato!!</string>
+		<string lang="ru">Разблокировано «посмотреть по сторонам»! </string>
+		<string lang="ar">تم فتح قفل البحث على الجانبين!!</string>
+		<string lang="tr">"Yanlara bakma" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>49</id>
+		<string lang="pt">Tocar a tela desbloqueada!!</string>
+		<string lang="es">Tocar la pantalla desbloqueada!!</string>
+		<string lang="en">Touch the screen unlocked!!</string>
+		<string lang="fr">Toucher l'écran - déverrouillé !</string>
+		<string lang="it">Tocca lo schermo sbloccato!!</string>
+		<string lang="ru">Разблокировано касание к экрану!</string>
+		<string lang="ar">تم فتح قفل لمس الشاشة!!</string>
+		<string lang="tr">"Ekrana dokun" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>50</id>
+		<string lang="pt">Cair num buraco desbloqueada!!</string>
+		<string lang="es">Caer en un agujero desbloqueada!!</string>
+		<string lang="en">Falling into a hole unlocked!!</string>
+		<string lang="fr">Tomber dans un trou - déverrouillé !</string>
+		<string lang="it">Caduta in un buco sbloccata!!</string>
+		<string lang="ru">Разблокировано падение в яму! </string>
+		<string lang="ar">تم فتح قفل السقوط في حفرة!!</string>
+		<string lang="tr">"Deliğe düşme" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>51</id>
+		<string lang="pt">Ficar triste desbloqueada!!</string>
+		<string lang="es">Ponerte triste desbloqueada!!</string>
+		<string lang="en">Sad unlocked!!</string>
+		<string lang="fr">Triste - déverrouillé !</string>
+		<string lang="it">Triste sbloccato!!</string>
+		<string lang="ru">Разблокирован печальный вид!</string>
+		<string lang="ar">تم فتح قفل الحزن!!</string>
+		<string lang="tr">"Üzgün" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>52</id>
+		<string lang="pt">Pegar o pé desbloqueada!!</string>
+		<string lang="es">Pegarle en el pie desbloqueada!!</string>
+		<string lang="en">Grab foot unlocked!!</string>
+		<string lang="fr">Attraper ses pieds - déverrouillé !</string>
+		<string lang="it">Afferra piede sbloccato!!</string>
+		<string lang="ru">Разблокировано «схватиться за ногу»!</string>
+		<string lang="ar">تم فتح قفل خطف القدم!!</string>
+		<string lang="tr">"Ayağı Yakala" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    <text>
+		<id>53</id>
+		<string lang="pt">Empurrar desbloqueada!!</string>
+		<string lang="es">Empujar desbloqueada!!</string>
+		<string lang="en">Push unlocked!!</string>
+		<string lang="fr">Pousser - déverrouillé !</string>
+		<string lang="it">Spingi sbloccato!!</string>
+		<string lang="ru">Разблокирован толчок!</string>
+		<string lang="ar">تم فتح قفل الدفع!!</string>
+		<string lang="tr">"İttir" kilidi açıldı!!</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>54</id>
+		<font>ShagExpert-Lounge</font>
+		<color>00000000</color>
+		<linespace>0.88</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Animações
+descobertas</string>
+		<string lang="es">Animaciones
+descubiertas</string>
+		<string lang="en">Discovered 
+animations </string>
+		<string lang="fr">animations
+découvertes</string>
+		<string lang="it">Animazioni 
+scoperte </string>
+		<string lang="ru" font="Rus">Разблокированные
+действия </string>
+		<string lang="ar" font="arial">
+الحركات التي
+تم اكتشافها</string>
+		<string lang="tr" font="mail">Bulunan 
+animasyonlar</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>55</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>ul</anchor>
+		<string lang="pt"> de </string>
+		<string lang="es"> de </string>
+		<string lang="en"> of </string>
+		<string lang="fr"> sur </string>
+		<string lang="it"> di </string>
+		<string lang="ru" font="Rus"> из </string>
+		<string lang="ar" font="arial"> من </string>
+		<string lang="tr" font="mail">  / </string>
+		<string lang="de"></string>
+	</text>
+ 
+    <text>
+		<id>56</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Imagem salva!</string>
+		<string lang="es">Imagen guardada!</string>
+		<string lang="en">Image saved!</string>
+		<string lang="fr">Image enregistrée !</string>
+		<string lang="it">Immagine salvata!</string>
+		<string lang="ru" font="Rus">Изображение сохранено!</string>
+		<string lang="ar" font="arial" in="0">تم حفظ الصورة!</string>
+		<string lang="tr" font="mail">Resim Kaydedildi!</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>57</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">A imagem foi guardada no seu album de fotos.</string>
+		<string lang="es">La imagen se guardo en su album de fotos.</string>
+		<string lang="en">The image was saved in your photo album.</string>
+		<string lang="fr">Cette image a été enregistrée dans ton album photo.</string>
+		<string lang="it">L’immagine è stata salvata nel tuo album fotografico.</string>
+		<string lang="ru" font="Rus">Изображение сохранено в твоем фотоальбоме.</string>
+		<string lang="ar" font="arial" in="0">تم حفظ الصورة في ألبوم الصور الخاص بك.</string>
+		<string lang="tr" font="mail">Resim fotoğraf albümüne kaydedildi.</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>58</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">OK</string>
+		<string lang="es">OK</string>
+		<string lang="en">OK</string>
+		<string lang="fr">OK</string>
+		<string lang="it">OK</string>
+		<string lang="ru" font="Rus">OK</string>
+		<string lang="ar" font="arial" in="0">موافق</string>
+		<string lang="tr" font="mail">TAMAM</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>59</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Erro</string>
+		<string lang="es">Error</string>
+		<string lang="en">Error</string>
+		<string lang="fr">Erreur :</string>
+		<string lang="it">Errore:</string>
+		<string lang="ru" font="Rus">Ошибка</string>
+		<string lang="ar" font="arial" in="0">خطأ:</string>
+		<string lang="tr" font="mail">Hata</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>60</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Cartão SD não está disponível</string>
+		<string lang="es">¡Tarjeta SD no está disponible!</string>
+		<string lang="en">SD Card is not available!</string>
+		<string lang="fr">Carte SD indisponible !</string>
+		<string lang="it">Scheda SD non disponibile!</string>
+		<string lang="ru" font="Rus">SD-карта недоступна!</string>
+		<string lang="ar" font="arial">بطاقة الذاكرة الرقمية غير متوفرة !</string>
+		<string lang="tr" font="mail">SD Kartı yok!</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>61</id>
+		<font>ShagExpert-Lounge</font>
+		<color>ffffff00</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">Hey! Dê uma olhada no meu Toonix, você também pode fazer o seu próprio, é so baixar o aplicativo da Android Market e se divertir com esses personagens incríveis! Visite: http://www.cartoonnetworkeurope.com/</string>
+		<string lang="es">¡Hey! Mira el Toonix que hice, tu también puedes hacer el tuyo, descarga el app en Android Market y diviértete con estos increíbles personajes! Visite: http://www.cartoonnetworkeurope.com/</string>
+		<string lang="en">Hey! look at my Toonix, you can also make your own, download the app from the App Store and have a lot of fun with these amazing characters! Visit: http://www.cartoonnetworkeurope.com/</string>
+		<string lang="fr">Hé ! Regarde mon Toonix ! Tu peux aussi créer ton propre Toonix ; télécharge l'appli sur l'App Store et amuse-toi avec ces incroyables personnages ! Visite http://www.cartoonnetworkeurope.com/</string>
+		<string lang="it">Ehi! Guarda il mio toonix! Puoi anche creartene uno tutto tuo, scaricare l’app dall’App Store e divertirti un sacco con questi simpatici personaggi! Visita http://www.cartoonnetworkeurope.com/</string>
+		<string lang="ru" font="Rus">Эй! Взгляните на моего Toonix! Вы тоже можете сделать своего персонажа: загрузите приложение из магазина App Store и играйте с классными персонажами!  Посетить сайт http://www.cartoonnetworkeurope.com/</string>
+		<string lang="ar" font="arial">مرحبًا! انظر إلى تونكس الخاص بي! يمكنك إنشاء واحدًا خاص بك أو تنزيل التطبيق من App Store والحصول على الكثير من المرح مع هذه الشخصيات المذهلة! قم بزيارة http://www.cartoonnetworkeurope.com/</string>
+		<string lang="tr" font="mail">Hey! Toonix'ime baksana! Senin de kendi Toonix'lerin olabilir. App Store'dan uygulamayı indir ve bu harika karakterlerle eğlen! http://www.cartoonnetworkeurope.com/ sitesine git</string>
+		<string lang="de"></string>
+	</text>
+    
+    <text>
+		<id>62</id>
+		<font>ShagExpert-Lounge</font>
+		<color>cccccc</color>
+		<linespace>1</linespace>
+		<alignment>center</alignment>
+		<pos> 0, 0, 0</pos>
+		<scale>1</scale>
+		<anchor>mc</anchor>
+		<string lang="pt">...Carregando...</string>
+		<string lang="es">...Cargando...</string>
+		<string lang="en">...Loading...</string>
+		<string lang="fr">...Chargement...</string>
+		<string lang="it">...Caricamento in corso...</string>
+		<string lang="ru" font="Rus">...идет загрузка...</string>
+		<string lang="ar" font="arial">...جاري التحميل...</string>
+		<string lang="tr" font="mail">...Yükleniyor...</string>
+		<string lang="de"></string>
+	</text>
+	
+</localization>
