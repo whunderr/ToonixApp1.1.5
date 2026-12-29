@@ -8,3 +8,5 @@ This decompiled version of the game includes extra features, made for PC users (
 Most specifically the model "Deepseek v4.1 Flash" and its 1214 Free variation from OpenCode.
 
 # ALL CONTENTS BY BLOK WISE & SKYDANCE
+
+If you are looking for the Skateboarding app, go to https://github.com/whunderr/ToonixSkateboardsApp/
